@@ -360,7 +360,7 @@ date,agent,asana_csm,seconds,reason,length_text,confidence
 2026-11-04,Chyna Elias,Chyna Elias,606,Account related call via other system,00:10:06,Explicit h:mm:ss; submitted Nov 16
 2026-11-05,Lisbeth Cruz Marte,Lisbeth Cruz Marte,3899,Account related call via other system,01:04:59,Explicit h:mm:ss
 2026-11-05,Summer Rima,Summer Rima,3780,8x8 Issue,01:03:00,"Explicit h:mm:ss; corrected in Asana Nov 13 (was 103, read as 103 min)"
-2026-11-05,Teresa Gregorio,Teresa Gregorio,749,Account related call via other system,12m 29s,Explicit units
+2026-11-05,Teresa Gregorio,Teresa Gregorio,729,Account related call via other system,00:12:09,Explicit h:mm:ss; corrected in Asana Nov 30 (was 12m 29s)
 2026-11-05,Teresa Gregorio,Teresa Gregorio,2700,8x8 Issue,00:45:00,Explicit units; Reliable Surveys
 2026-11-06,Brittany Hohensee,Brittany Hohensee,6252,8x8 Issue,01:44:12,Explicit h:mm:ss
 2026-11-06,Holly Fatla,Holly Koehn,960,Account related call via other system,16m,ASSUMED minutes from note
@@ -425,4 +425,6 @@ date,agent,asana_csm,seconds,reason,length_text,confidence
 2026-11-20,Donny Dishmey Febles,Donny Dishmey Febles,783,Account related call via other system,00:13:03,Explicit h:mm:ss
 2026-11-23,Brittany Hohensee,Brittany Hohensee,1810,Account related call via other system,00:30:10,Explicit h:mm:ss
 2026-11-23,Mansi Aggarwal,Mansi Aggarwal,2700,Account related call via other system,45 mins,Explicit units
-2026-11-24,Pedro Jimenez Medina,Pedro Jimenez Medina,1500,Account related call via other system,00:25:00,Explicit h:mm:ss
+2026-11-24,Pedro Jimenez Medina,Pedro Jimenez Medina,1582,Account related call via other system,00:26:22,Explicit h:mm:ss; corrected in Asana Nov 30 (was 00:25:00)
+2026-11-25,Mansi Aggarwal,Mansi Aggarwal,4500,Account related call via other system,01:15:00,Explicit h:mm:ss
+2026-11-26,Mansi Aggarwal,Mansi Aggarwal,3600,Account related call via other system,01:00:00,Explicit h:mm:ss
