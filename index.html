@@ -317,7 +317,7 @@ const DATA_BASE = './data/';
     on days they actually worked, so absence does not count against them.      */
 const SLA_HOURS = 75;
 /* ============================ state ============================ */
-const S={handling:[],statusPool:[],filled:0,adj:[],inter:[],tz:new Map(),unknownP:new Map(),roster:new Map(),files:[],warn:[],exclude:[],excluded:new Map(),view:'trend',
+const S={handling:[],statusPool:[],filled:0,adj:[],inter:[],tz:new Map(),unknownP:new Map(),roster:new Map(),rosterVers:null,files:[],warn:[],exclude:[],excluded:new Map(),view:'trend',
          filters:{fCoach:new Set(),fTeam:new Set(),fStatus:new Set(),fAgent:new Set()},msVals:{},
        sort:{period:['period',1],agent:['adjusted',-1],coach:['adjusted',-1],adj:['date',-1],
                 iagent:['offers',-1],iperiod:['key',1],sla:['pace',-1]}};
@@ -532,10 +532,11 @@ function parseCSV(text){
   const H=rows[0].map(x=>String(x).trim().toLowerCase());
   return rows.slice(1).map(r=>{const o={};H.forEach((h,i)=>o[h]=r[i]==null?'':String(r[i]).trim());return o;});
 }
-function loadRoster(objs){
+function loadRoster(objs,into){
+  const M=into||S.roster;
   objs.forEach(o=>{
     if(!o.agent)return;
-    S.roster.set(o.agent,{agent:o.agent,coach:o.coach||'Unassigned',manager:o.manager||'',
+    M.set(o.agent,{agent:o.agent,coach:o.coach||'Unassigned',manager:o.manager||'',
       team:o.team||'',group:o.group||'',status:o.status||'Active',
       asana:o.asana_name||o.agent,agentId:o.agent_id||''});
   });
@@ -551,13 +552,24 @@ function loadAdj(objs){
 
 /* ============================ loading ============================ */
 async function loadFromRepo(){
-  S.handling=[];S.statusPool=[];S.filled=0;S.sink=null;S.adj=[];S.inter=[];S.tz=new Map();S.unknownP=new Map();S.roster=new Map();S.files=[];S.warn=[];
+  S.handling=[];S.statusPool=[];S.filled=0;S.sink=null;S.adj=[];S.inter=[];S.tz=new Map();S.unknownP=new Map();S.roster=new Map();S.rosterVers=null;S.files=[];S.warn=[];
   const man=await fetch(DATA_BASE+'manifest.json',{cache:'no-store'}).then(r=>{
     if(!r.ok)throw new Error('manifest.json not found at '+DATA_BASE+' ('+r.status+')');return r.json();});
   const rosterFile=man.roster||'roster.csv', adjFile=man.adjustments||'adjustments.csv';
   const rt=await fetch(DATA_BASE+rosterFile,{cache:'no-store'});
   if(!rt.ok)throw new Error(rosterFile+' not found');
   loadRoster(parseCSV(await rt.text())); S.files.push(rosterFile);
+  /* Effective-dated org changes. roster.csv is the chart in force from the start
+     of the data; each entry in man.rosters replaces coach, team and status from
+     its "from" date forward, so earlier days keep the coach they had then. */
+  S.rosterVers=[{from:'0000-00-00',map:S.roster}];
+  for(const rv of (man.rosters||[]).slice().sort((a,b)=>a.from<b.from?-1:1)){
+    const rr=await fetch(DATA_BASE+rv.file,{cache:'no-store'});
+    if(!rr.ok){S.warn.push(rv.file+' listed in manifest but not found');continue;}
+    const M=new Map(); loadRoster(parseCSV(await rr.text()),M);
+    S.rosterVers.push({from:rv.from,map:M}); S.files.push(rv.file+' (roster from '+rv.from+')');
+  }
+  S.roster=S.rosterVers[S.rosterVers.length-1].map;
   const at=await fetch(DATA_BASE+adjFile,{cache:'no-store'});
   if(at.ok){loadAdj(parseCSV(await at.text()));S.files.push(adjFile);}
   else S.warn.push(adjFile+' not found, so no adjustments are applied');
@@ -625,10 +637,10 @@ function applyExclusions(){
   // (the SLA tab) do not seed an empty row for someone who is excluded.
   // Safe here: parsing has already run, so their interaction legs were
   // recognised as agent legs and then filtered out above, not flagged unknown.
-  ex.forEach(n=>S.roster.delete(n));
+  ex.forEach(n=>{S.roster.delete(n);(S.rosterVers||[]).forEach(v=>v.map.delete(n));});
 }
 async function loadFromFiles(list){
-  S.handling=[];S.statusPool=[];S.filled=0;S.sink=null;S.adj=[];S.inter=[];S.tz=new Map();S.unknownP=new Map();S.roster=new Map();S.files=[];S.warn=[];
+  S.handling=[];S.statusPool=[];S.filled=0;S.sink=null;S.adj=[];S.inter=[];S.tz=new Map();S.unknownP=new Map();S.roster=new Map();S.rosterVers=null;S.files=[];S.warn=[];
   const arr=[...list], csvs=arr.filter(f=>/\.csv$/i.test(f.name));
   for(const f of csvs){
     const txt=await f.text(), objs=parseCSV(txt), h=Object.keys(objs[0]||{});
@@ -655,7 +667,13 @@ async function loadFromFiles(list){
 }
 
 /* ============================ model ============================ */
-function meta(a){
+function meta(a,d){
+  const V=S.rosterVers;
+  if(V&&V.length>1&&d){
+    for(let i=V.length-1;i>=0;i--){
+      if(d>=V[i].from){const m=V[i].map.get(a); if(m)return m;}
+    }
+  }
   return S.roster.get(a)||{agent:a,coach:'Unassigned',manager:'',team:'Unknown',group:'',status:'Active',asana:a};
 }
 function buildRows(){
@@ -670,7 +688,7 @@ function buildRows(){
     if(!m.has(k))m.set(k,{agent:a.agent,date:a.date,hand:0,adj:0,n:0,group:''});
     const r=m.get(k); r.adj+=(a.sec||0); r.n++;
   });
-  return [...m.values()].map(r=>{const md=meta(r.agent);
+  return [...m.values()].map(r=>{const md=meta(r.agent,r.date);
     return {...r,coach:md.coach,team:md.team,status:md.status,
             group:r.group||md.group,total:r.hand+r.adj,active:r.hand>0?1:0};});
 }
@@ -809,11 +827,11 @@ function render(){
   /* adjustments */
   const f=$('from').value,t=$('to').value;
   const C=selected('fCoach'),T=selected('fTeam'),St=selected('fStatus'),A=selected('fAgent');
-  const arows=sortBy(S.adj.filter(a=>{const m=meta(a.agent);
+  const arows=sortBy(S.adj.filter(a=>{const m=meta(a.agent,a.date);
       return (!f||a.date>=f)&&(!t||a.date<=t)&&(!C.length||C.includes(m.coach))&&
              (!T.length||T.includes(m.team))&&(!St.length||St.includes(m.status))&&
              (!A.length||A.includes(a.agent));})
-    .map(a=>({...a,coach:meta(a.agent).coach})),S.sort.adj);
+    .map(a=>({...a,coach:meta(a.agent,a.date).coach})),S.sort.adj);
   table($('t-adj'),[
     {k:'date',t:'Date',l:1,f:r=>esc(r.date),ft:()=>'Total'},
     {k:'agent',t:'CSM',l:1,f:r=>esc(r.agent),ft:f=>arows.length+' records'},
@@ -825,7 +843,7 @@ function render(){
   ],arows,'adj',{});
 
   /* interactions */
-  const iRows=S.inter.filter(x=>{const md=meta(x.agent);
+  const iRows=S.inter.filter(x=>{const md=meta(x.agent,x.date);
     return (!f||x.date>=f)&&(!t||x.date<=t)&&(!C.length||C.includes(md.coach))&&
            (!T.length||T.includes(md.team))&&(!St.length||St.includes(md.status))&&
            (!A.length||A.includes(x.agent));});
@@ -871,7 +889,7 @@ function render(){
     {k:'coach',t:'Coach',l:1,f:r=>esc(r.coach),ft:f=>f.nAgents+' CSMs'},
     {k:'team',t:'Team',l:1,f:r=>esc(r.team)},
     ...icols('CSM').slice(2)],ia,'iagent',itot);
-  table($('t-icoach'),icols('Coach'),sortBy(iroll(x=>meta(x.agent).coach),S.sort.iagent),'iagent',itot);
+  table($('t-icoach'),icols('Coach'),sortBy(iroll(x=>meta(x.agent,x.date).coach),S.sort.iagent),'iagent',itot);
 
   /* SLA — always quarter to date, ignores the date range above */
   const anchor=$('to').value||(S.rows.map(x=>x.date).sort().pop()||'');
