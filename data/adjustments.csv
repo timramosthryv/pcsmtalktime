@@ -428,3 +428,4 @@ date,agent,asana_csm,seconds,reason,length_text,confidence
 2026-11-24,Pedro Jimenez Medina,Pedro Jimenez Medina,1582,Account related call via other system,00:26:22,Explicit h:mm:ss; corrected in Asana Nov 30 (was 00:25:00)
 2026-11-25,Mansi Aggarwal,Mansi Aggarwal,4500,Account related call via other system,01:15:00,Explicit h:mm:ss
 2026-11-26,Mansi Aggarwal,Mansi Aggarwal,3600,Account related call via other system,01:00:00,Explicit h:mm:ss
+2026-11-30,Jasmine McLain,Jasmine McLain,165,Account related call via other system,00:02:45,Explicit h:mm:ss
