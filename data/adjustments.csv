@@ -414,7 +414,7 @@ date,agent,asana_csm,seconds,reason,length_text,confidence
 2026-11-18,Brittany Hohensee,Brittany Hohensee,4500,8x8 Issue,01:15:00,Explicit h:mm:ss
 2026-11-18,Antonio Perez,Antonio Perez,4664,Account related call via other system,01:17:44,Explicit h:mm:ss
 2026-11-18,Taylor Sloan,Taylor Sloan,620,Account related call via other system,10:20,ASSUMED mm:ss
-2026-11-19,Will King,Will King,1958,Account related call via other system,00:32:38,Explicit h:mm:ss
+2026-11-19,William King,Will King,1958,Account related call via other system,00:32:38,Explicit h:mm:ss
 2026-11-19,Chyna Elias,Chyna Elias,1020,Account related call via other system,00:17:00,Explicit h:mm:ss
 2026-11-19,Jasmine McLain,Jasmine McLain,715,Account related call via other system,00:11:55,Explicit h:mm:ss
 2026-11-19,Jasmine McLain,Jasmine McLain,435,Account related call via other system,00:07:15,Explicit h:mm:ss
@@ -429,3 +429,7 @@ date,agent,asana_csm,seconds,reason,length_text,confidence
 2026-11-25,Mansi Aggarwal,Mansi Aggarwal,4500,Account related call via other system,01:15:00,Explicit h:mm:ss
 2026-11-26,Mansi Aggarwal,Mansi Aggarwal,3600,Account related call via other system,01:00:00,Explicit h:mm:ss
 2026-11-30,Jasmine McLain,Jasmine McLain,165,Account related call via other system,00:02:45,Explicit h:mm:ss
+2026-12-01,Lisbeth Cruz Marte,Lisbeth Cruz Marte,718,8x8 Issue,00:11:58,Explicit h:mm:ss
+2026-12-02,Mansi Aggarwal,Mansi Aggarwal,2700,8x8 Issue,45 mins,Explicit units
+2026-12-02,Mansi Aggarwal,Mansi Aggarwal,3120,Account related call via other system,00:52:00,Explicit h:mm:ss
+2026-12-02,Mansi Aggarwal,Mansi Aggarwal,2100,8x8 Issue,00:35:00,Explicit h:mm:ss
