@@ -612,13 +612,17 @@ function mergeStatusFill(){
   S.filled=0;
   if(!S.statusPool.length)return;
   const have=new Set(S.handling.map(h=>h.agent+'|'+h.date));
+  /* The status export returns one row per agent per group, so an agent who also
+     works another group has two rows on the same day. Add them together; taking
+     only the first row silently drops those hours. */
+  const add=new Map();
   S.statusPool.forEach(h=>{
     const k=h.agent+'|'+h.date;
     if(have.has(k))return;
-    have.add(k);
-    S.handling.push(Object.assign({},h,{fill:true}));
-    S.filled++;
+    if(add.has(k)){add.get(k).sec+=h.sec;return;}
+    add.set(k,Object.assign({},h,{fill:true}));
   });
+  add.forEach(v=>{S.handling.push(v);S.filled++;});
 }
 function applyExclusions(){
   const ex=new Set(S.exclude); S.excluded=new Map();
