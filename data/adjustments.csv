@@ -429,7 +429,17 @@ date,agent,asana_csm,seconds,reason,length_text,confidence
 2026-11-25,Mansi Aggarwal,Mansi Aggarwal,4500,Account related call via other system,01:15:00,Explicit h:mm:ss
 2026-11-26,Mansi Aggarwal,Mansi Aggarwal,3600,Account related call via other system,01:00:00,Explicit h:mm:ss
 2026-11-30,Jasmine McLain,Jasmine McLain,165,Account related call via other system,00:02:45,Explicit h:mm:ss
-2026-12-01,Lisbeth Cruz Marte,Lisbeth Cruz Marte,718,8x8 Issue,00:11:58,Explicit h:mm:ss
+2026-12-01,Lisbeth Cruz Marte,Lisbeth Cruz Marte,718,8x8 Issue,00:11:58,"Explicit h:mm:ss; same account as the 00:10:51 record that day (PRV Tree Service), possible duplicate"
+2026-12-01,Lisbeth Cruz Marte,Lisbeth Cruz Marte,651,8x8 Issue,00:10:51,"Explicit h:mm:ss; same account as the 00:11:58 record that day (PRV Tree Service), possible duplicate"
+2026-12-01,Keila Moreno Mercado,Keila Moreno,2100,8x8 Issue,00:35:00,Explicit h:mm:ss
 2026-12-02,Mansi Aggarwal,Mansi Aggarwal,2700,8x8 Issue,45 mins,Explicit units
 2026-12-02,Mansi Aggarwal,Mansi Aggarwal,3120,Account related call via other system,00:52:00,Explicit h:mm:ss
 2026-12-02,Mansi Aggarwal,Mansi Aggarwal,2100,8x8 Issue,00:35:00,Explicit h:mm:ss
+2026-12-02,Summer Rima,Summer Rima,1855,Account related call via other system,00:30:55,Explicit h:mm:ss
+2026-12-02,Kelly Householder,Kelly Householder,2334,Account related call via other system,00:38:54,Explicit h:mm:ss
+2026-12-02,Holly Fatla,Holly Koehn,2620,Account related call via other system,00:43:40,Explicit h:mm:ss
+2026-12-02,Jonathan Miles,Jonathan Miles,2340,Account related call via other system,39,ASSUMED minutes
+2026-12-02,Jonathan Miles,Jonathan Miles,2760,Account related call via other system,46,ASSUMED minutes
+2026-12-02,Haley Mitchell,Haley Mitchell,3411,Account related call via other system,00:56:51,Explicit h:mm:ss
+2026-12-02,Lauren Crutchfield,Lauren Crutchfield,625,Account related call via other system,00:10:25,Explicit h:mm:ss
+2026-12-03,Mansi Aggarwal,Mansi Aggarwal,7500,Account related call via other system,02:05:00,Explicit h:mm:ss
