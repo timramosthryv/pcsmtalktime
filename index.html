@@ -189,8 +189,8 @@ code{font-family:ui-monospace,'SF Mono',Menlo,Consolas,monospace;font-size:12px;
 
 <div class="panel" id="filterPanel">
   <div class="filters">
-    <div class="f"><label>From</label><input type="date" id="from"></div>
-    <div class="f"><label>To</label><input type="date" id="to"></div>
+    <div class="f"><label>From</label><input type="date" id="from" autocomplete="off"></div>
+    <div class="f"><label>To</label><input type="date" id="to" autocomplete="off"></div>
     <div class="f"><label>Group periods by</label>
       <select id="gran"><option value="day">Day</option><option value="week">Week</option>
         <option value="month" selected>Month</option><option value="quarter">Quarter</option></select></div>
@@ -1072,7 +1072,8 @@ function initFilters(){
   msBuild('fCoach',u('coach'));msBuild('fTeam',u('team'));
   msBuild('fStatus',u('status'));msBuild('fAgent',u('agent'));
   const ds=S.rows.map(r=>r.date).sort();
-  if(!$('from').value){$('from').value=ds[0];$('to').value=ds[ds.length-1];}
+  // Always open on the full range of the newest data, so a refresh or Reload never hides new days.
+  $('from').value=ds[0];$('to').value=ds[ds.length-1];
   const months=[...new Set(ds.map(d=>d.slice(0,7)))].sort();
   const qs=[...new Set(ds.map(d=>{const m=+d.slice(5,7);return d.slice(0,4)+' Q'+(Math.floor((m-1)/3)+1);}))].sort();
   const P=[['All data',ds[0],ds[ds.length-1],'month']];
