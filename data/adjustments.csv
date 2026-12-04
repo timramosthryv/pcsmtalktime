@@ -1,445 +1,454 @@
-date,agent,asana_csm,seconds,reason,length_text,confidence
-2026-07-31,Ruchi Sharma,Ruchi Sharma,1800,8x8 Issue,30 mins,Explicit units
-2026-08-03,Madison McCaskey,Madison McCaskey,2493,,41:33,ASSUMED mm:ss
-2026-08-04,Ruchi Sharma,Ruchi Sharma,3000,8x8 Issue,50 Mins,Explicit units
-2026-08-06,Brittany Hohensee,Brittany Hohensee,4800,Account related call via other system,1h 20m,Explicit units
-2026-08-06,Jasmine McLain,Jasmine McLain,2674,Account related call via other system,44m 34s,Explicit units
-2026-08-06,Jonathan Miles,Jonathan Miles,1920,Account related call via other system,32,ASSUMED minutes
-2026-08-06,Keila Moreno Mercado,Keila Moreno,2400,8x8 Issue,40 minutes,Explicit units
-2026-08-06,Kelly Householder,Kelly Householder,3502,,58:22,ASSUMED mm:ss
-2026-08-06,Staci Maples (MAPLES01),Staci Maples,2640,Account related call via other system,44 minutes,Explicit units
-2026-08-10,Hunter Leake,Hunter Leake,3563,,59:23,ASSUMED mm:ss
-2026-08-10,Jenny Kimerling,Jenny Kimerling,1680,,28 minutes,Explicit units
-2026-08-10,Mark Hayes,Mark Hayes,1638,,27:18,ASSUMED mm:ss
-2026-08-11,Alicia Battiata,Alicia Battiata,4020,,1:07:00,Explicit h:mm:ss
-2026-08-11,David Ostendorf,David Ostendorf,1800,,30 minutes,Explicit units
-2026-08-11,Jenny Kimerling,Jenny Kimerling,1380,,23 minutes,Explicit units
-2026-08-11,Jenny Kimerling,Jenny Kimerling,3900,,1 hour and 5 minutes,Explicit units
-2026-08-11,Jonathan Miles,Jonathan Miles,900,,15,ASSUMED minutes
-2026-08-11,Jonathan Miles,Jonathan Miles,1800,,30,ASSUMED minutes
-2026-08-11,Mark Hayes,Mark Hayes,2536,,42:16,ASSUMED mm:ss
-2026-08-11,William King,Will King,1818,,30.18,ASSUMED decimal means mm.ss
-2026-08-12,Chyna Elias,Chyna Elias,2682,,44min 42sec,Explicit units
-2026-08-12,Hunter Leake,Hunter Leake,2068,,34:28,ASSUMED mm:ss
-2026-08-12,Hunter Leake,Hunter Leake,3245,,54:05,ASSUMED mm:ss
-2026-08-12,Jenny Kimerling,Jenny Kimerling,2700,,45 minutes,Explicit units
-2026-08-12,Keila Moreno Mercado,Keila Moreno,1560,,26 minutes,Explicit units
-2026-08-12,Ruchi Sharma,Ruchi Sharma,1200,,20Mins,Explicit units
-2026-08-12,Scott Jennings,Scott Jennings,3234,,53:54,ASSUMED mm:ss
-2026-08-13,Jonathan Miles,Jonathan Miles,900,,15,ASSUMED minutes
-2026-08-14,Donny Dishmey Febles,Donny Dishmey Febles,1378,,22:58,ASSUMED mm:ss
-2026-08-14,Hunter Leake,Hunter Leake,1235,,20:35,ASSUMED mm:ss
-2026-08-14,Scott Jennings,Scott Jennings,3798,,01:03:18,Explicit h:mm:ss
-2026-08-14,Yenifer Medina Perez,Yenifer Medina,1380,,23 minutes,Explicit units
-2026-08-17,Hunter Leake,Hunter Leake,3596,,59:56,ASSUMED mm:ss
-2026-08-17,Jenny Kimerling,Jenny Kimerling,1260,,21 minutes,Explicit units
-2026-08-17,Jonathan Miles,Jonathan Miles,1800,,30,ASSUMED minutes
-2026-08-17,Madison McCaskey,Madison McCaskey,5129,,1:25:29,Explicit h:mm:ss
-2026-08-17,Mark Hayes,Mark Hayes,2589,,43:09,ASSUMED mm:ss
-2026-08-17,Scott Jennings,Scott Jennings,2873,,47:53,ASSUMED mm:ss
-2026-08-17,Scott Jennings,Scott Jennings,2682,,44:42,ASSUMED mm:ss
-2026-08-18,Kelly Householder,Kelly Householder,2269,,37:49,ASSUMED mm:ss
-2026-08-18,Madison McCaskey,Madison McCaskey,1332,,22:12,ASSUMED mm:ss
-2026-08-18,William King,Will King,608,,10.08,ASSUMED decimal means mm.ss
-2026-08-19,Brittany Hohensee,Brittany Hohensee,2952,,00:49:12,Explicit h:mm:ss
-2026-08-19,Haley Mitchell,Haley Mitchell,2100,,35 minutes,Explicit units
-2026-08-19,Jenny Kimerling,Jenny Kimerling,4140,,69 minutes,Explicit units
-2026-08-19,Keila Moreno Mercado,Keila Moreno,1440,,24 minutes,Explicit units
-2026-08-19,Keila Moreno Mercado,Keila Moreno,3480,,58 minutes,Explicit units
-2026-08-19,Ladonna Williams,La'Donna Williams,5446,,1:30:46,Explicit h:mm:ss
-2026-08-19,Mark Hayes,Mark Hayes,2340,,39 minutes,Explicit units
-2026-08-20,Brittany Hohensee,Brittany Hohensee,2605,,00:43:25,Explicit h:mm:ss
-2026-08-20,Donny Dishmey Febles,Donny Dishmey Febles,1883,,00:31:23,Explicit h:mm:ss
-2026-08-20,Donny Dishmey Febles,Donny Dishmey Febles,2724,,00:45:24,Explicit h:mm:ss
-2026-08-20,Jasmine McLain,Jasmine McLain,4598,,1h 16m 38s,Explicit units
-2026-08-20,Jonathan Miles,Jonathan Miles,1740,,29,ASSUMED minutes
-2026-08-21,Erika Hubbard,Erika Hubbard,2935,,48.55,ASSUMED decimal means mm.ss
-2026-08-21,Jonathan Miles,Jonathan Miles,1680,,28,ASSUMED minutes
-2026-08-21,Mark Hayes,Mark Hayes,1931,,32:11,ASSUMED mm:ss
-2026-08-21,Scott Jennings,Scott Jennings,1754,,29:14,ASSUMED mm:ss
-2026-08-24,Brittany Hohensee,Brittany Hohensee,579,,09:39,ASSUMED mm:ss
-2026-08-24,Erika Hubbard,Erika Hubbard,3120,,52 mins,Explicit units
-2026-08-24,Erika Hubbard,Erika Hubbard,1260,,21.00,ASSUMED decimal means mm.ss
-2026-08-24,Madison McCaskey,Madison McCaskey,5520,,1:32,"1 hr 32 min, confirmed by Tim Ramos Nov 2026"
-2026-08-25,Hunter Leake,Hunter Leake,1965,,32:45,ASSUMED mm:ss
-2026-08-25,Hunter Leake,Hunter Leake,3987,,1:06:27,Explicit h:mm:ss
-2026-08-25,Jasmine McLain,Jasmine McLain,1841,,30 m 41 s,Explicit units
-2026-08-25,Jonathan Miles,Jonathan Miles,1260,,21,ASSUMED minutes
-2026-08-25,Jonathan Miles,Jonathan Miles,3600,,60,ASSUMED minutes
-2026-08-25,Jonathan Miles,Jonathan Miles,1620,,27,ASSUMED minutes
-2026-08-25,Ruchi Sharma,Ruchi Sharma,4500,,75mins,Explicit units
-2026-08-26,Erika Hubbard,Erika Hubbard,724,,12:04,ASSUMED mm:ss
-2026-08-26,Holly Fatla,Holly Koehn,2220,,37 min,Explicit units
-2026-08-26,Holly Fatla,Holly Koehn,1620,,27 min,Explicit units
-2026-08-26,Jonathan Miles,Jonathan Miles,840,,14,ASSUMED minutes
-2026-08-26,Mark Hayes,Mark Hayes,2831,,47:11,ASSUMED mm:ss
-2026-08-26,Pedro Jimenez Medina,Pedro Jimenez Medina,4980,,83 minutes,Explicit units
-2026-08-26,Summer Rima,Summer Rima,4500,,75,ASSUMED minutes
-2026-08-26,Summer Rima,Summer Rima,4560,,76,ASSUMED minutes
-2026-08-27,Jasmine McLain,Jasmine McLain,1278,,21m 18s,Explicit units
-2026-08-27,Stephanie Stalone (STALOS01),Stephanie Noffsinger,3337,,55.37,ASSUMED decimal means mm.ss
-2026-08-27,Yenifer Medina Perez,Yenifer Medina,1800,,30 min,Explicit units
-2026-08-28,Jonathan Miles,Jonathan Miles,2400,,40,ASSUMED minutes
-2026-08-28,Lisbeth Cruz Marte,Lisbeth Cruz Marte,2657,,44m 17s,Explicit units
-2026-08-28,William King,Will King,614,,10:14,ASSUMED mm:ss
-2026-08-28,Yenifer Medina Perez,Yenifer Medina,2640,,44 min,Explicit units
-2026-08-31,Brittany Hohensee,Brittany Hohensee,3060,,51 minutes,Explicit units
-2026-08-31,Brittany Hohensee,Brittany Hohensee,1980,,33 minutes,Explicit units
-2026-08-31,Brittany Hohensee,Brittany Hohensee,1920,,32 minutes,Explicit units
-2026-08-31,Haley Mitchell,Haley Mitchell,1028,,17:08,ASSUMED mm:ss
-2026-08-31,Jonathan Miles,Jonathan Miles,480,,8,ASSUMED minutes
-2026-08-31,Keila Moreno Mercado,Keila Moreno,1080,,18 minutes,Explicit units
-2026-08-31,Keila Moreno Mercado,Keila Moreno,2160,,36 minutes,Explicit units
-2026-08-31,Mark Hayes,Mark Hayes,1388,,23:08,ASSUMED mm:ss
-2026-09-01,Holly Fatla,Holly Koehn,255,,4m 15s,Explicit units
-2026-09-01,Holly Fatla,Holly Koehn,1375,,22m 55s,Explicit units
-2026-09-01,Holly Fatla,Holly Koehn,932,,15m 32s,Explicit units
-2026-09-01,Kelly Householder,Kelly Householder,656,Account related call via other system,0:10:56,"From call-log screenshots supplied by Tim Ramos, Oct 2026"
-2026-09-01,Teresa Gregorio,Teresa Gregorio,12240,,3:24:65,"3 hr 24 min, confirmed by Tim Ramos Nov 2026"
-2026-09-02,Alicia Battiata,Alicia Battiata,1412,,23:32,ASSUMED mm:ss
-2026-09-02,Brittany Hohensee,Brittany Hohensee,3237,,53:57,ASSUMED mm:ss
-2026-09-02,Chyna Elias,Chyna Elias,1026,,17min 6sec,Explicit units
-2026-09-02,Erika Hubbard,Erika Hubbard,2411,,40 mins 11sec,Explicit units
-2026-09-02,Jonathan Miles,Jonathan Miles,900,,15,ASSUMED minutes
-2026-09-02,Kelly Householder,Kelly Householder,2349,Account related call via other system,0:39:09,"From call-log screenshots supplied by Tim Ramos, Oct 2026"
-2026-09-02,Madison McCaskey,Madison McCaskey,1147,,19:07,ASSUMED mm:ss
-2026-09-02,Madison McCaskey,Madison McCaskey,983,,16:23,ASSUMED mm:ss
-2026-09-02,Mark Hayes,Mark Hayes,1998,,33:18,ASSUMED mm:ss
-2026-09-02,Sydney Pacheco,Sydney Pacheco,4200,,70 minutes,Explicit units
-2026-09-03,Alicia Battiata,Alicia Battiata,2557,,42:37,ASSUMED mm:ss
-2026-09-03,Alicia Battiata,Alicia Battiata,2875,,47:55,ASSUMED mm:ss
-2026-09-03,Haley Mitchell,Haley Mitchell,3247,,54:07,ASSUMED mm:ss
-2026-09-03,Keila Moreno Mercado,Keila Moreno,2940,,49 minutes,Explicit units
-2026-09-03,Keila Moreno Mercado,Keila Moreno,3360,,56 minutes,Explicit units
-2026-09-03,Pedro Jimenez Medina,Pedro Jimenez Medina,2640,,44 minutes,Explicit units
-2026-09-03,Stephanie Stalone (STALOS01),Stephanie Noffsinger,1475,,24.35,ASSUMED decimal means mm.ss
-2026-09-03,William King,Will King,1297,,21.37,ASSUMED decimal means mm.ss
-2026-09-04,Kelly Householder,Kelly Householder,222,Account related call via other system,0:03:42,"From call-log screenshots supplied by Tim Ramos, Oct 2026"
-2026-09-04,William King,Will King,690,,11.30,ASSUMED decimal means mm.ss
-2026-09-08,Alicia Battiata,Alicia Battiata,2160,,36:00,ASSUMED mm:ss
-2026-09-08,Chyna Elias,Chyna Elias,784,,13min 4sec,Explicit units
-2026-09-08,David Ostendorf,David Ostendorf,1800,,30 minutes,Explicit units
-2026-09-08,Jonathan Miles,Jonathan Miles,1800,,30,ASSUMED minutes
-2026-09-08,Kelly Householder,Kelly Householder,2894,Account related call via other system,0:48:14,"From call-log screenshots supplied by Tim Ramos, Oct 2026"
-2026-09-08,Mark Hayes,Mark Hayes,645,,10:45,ASSUMED mm:ss
-2026-09-08,Scott Jennings,Scott Jennings,2212,,36:52,ASSUMED mm:ss
-2026-09-08,Teresa Gregorio,Teresa Gregorio,1434,,23.9 minutes,Explicit units
-2026-09-09,Alicia Battiata,Alicia Battiata,1404,,23:24,ASSUMED mm:ss
-2026-09-09,Brittany Hohensee,Brittany Hohensee,2225,,37:05,ASSUMED mm:ss
-2026-09-09,Brittany Hohensee,Brittany Hohensee,982,,16:22,ASSUMED mm:ss
-2026-09-09,David Ostendorf,David Ostendorf,3600,,1 hour,Explicit units
-2026-09-09,Kelly Householder,Kelly Householder,2174,Account related call via other system,0:36:14,"From call-log screenshots supplied by Tim Ramos, Oct 2026"
-2026-09-09,Madison McCaskey,Madison McCaskey,6060,,1:41:00,Explicit h:mm:ss
-2026-09-09,Mark Hayes,Mark Hayes,2174,,36:14,ASSUMED mm:ss
-2026-09-09,Pedro Jimenez Medina,Pedro Jimenez Medina,4260,,1 hour and 11 minutes,Explicit units
-2026-09-09,Staci Maples (MAPLES01),Staci Maples,660,,1hr11min,Explicit units
-2026-09-10,Brittany Hohensee,Brittany Hohensee,956,,15: 56,ASSUMED mm:ss
-2026-09-10,Holly Fatla,Holly Koehn,1620,,27 min,Explicit units
-2026-09-10,Hunter Leake,Hunter Leake,2709,,45:09,ASSUMED mm:ss
-2026-09-10,Madison McCaskey,Madison McCaskey,4680,,1:53:00 (35 minutes was in 8x8),Stated in note
-2026-09-11,Chyna Elias,Chyna Elias,1155,,19min 15sec,Explicit units
-2026-09-11,Jenny Kimerling,Jenny Kimerling,1500,,25 minutes,Explicit units
-2026-09-11,Kelly Householder,Kelly Householder,274,Account related call via other system,0:04:34,"From call-log screenshots supplied by Tim Ramos, Oct 2026"
-2026-09-11,Lorenz Marsh,Lorenz Marsh,4380,,1hr 13mn,Explicit units
-2026-09-11,Mark Hayes,Mark Hayes,2232,,37:12,ASSUMED mm:ss
-2026-09-11,William King,Will King,1002,,16.42,ASSUMED decimal means mm.ss
-2026-09-11,William King,Will King,1113,,18.33,ASSUMED decimal means mm.ss
-2026-09-14,Brittany Hohensee,Brittany Hohensee,1869,,31m 9s,Explicit units
-2026-09-14,Brittany Hohensee,Brittany Hohensee,1053,,17m 33s,Explicit units
-2026-09-14,Glenys Rodriguez,Glenys Rodriguez Gomez,,,Gnarly By Nature Tree Service,UNPARSEABLE
-2026-09-14,Glenys Rodriguez,Glenys Rodriguez Gomez,2340,,39,ASSUMED minutes
-2026-09-14,Jonathan Miles,Jonathan Miles,780,,13,ASSUMED minutes
-2026-09-14,Kelly Householder,Kelly Householder,4800,Account related call via other system,1:20:00,"From call-log screenshots supplied by Tim Ramos, Oct 2026"
-2026-09-14,Madison McCaskey,Madison McCaskey,1902,,01:00:01.000 (28:19 was on 8x8),Stated in note
-2026-09-14,Mark Hayes,Mark Hayes,1819,,30:19,ASSUMED mm:ss
-2026-09-14,Teresa Gregorio,Teresa Gregorio,1352,,22.32,ASSUMED decimal means mm.ss
-2026-09-14,Teresa Gregorio,Teresa Gregorio,1191,,19m 51s,Explicit units
-2026-09-15,Chyna Elias,Chyna Elias,4182,,1hr 9min 42sec,Explicit units
-2026-09-15,David Ostendorf,David Ostendorf,3000,,50 minutes,Explicit units
-2026-09-15,Hunter Leake,Hunter Leake,1941,,32:21,ASSUMED mm:ss
-2026-09-15,Jonathan Miles,Jonathan Miles,600,,10,ASSUMED minutes
-2026-09-15,Kelly Householder,Kelly Householder,853,Account related call via other system,0:14:13,"From call-log screenshots supplied by Tim Ramos, Oct 2026"
-2026-09-15,Madison McCaskey,Madison McCaskey,743,,00:31:35.000 (19:12 on 8x8 12:23 to be added,Stated in note
-2026-09-15,Mark Hayes,Mark Hayes,2210,,36:50,ASSUMED mm:ss
-2026-09-15,William King,Will King,2521,,42.01,ASSUMED decimal means mm.ss
-2026-09-16,Brittany Hohensee,Brittany Hohensee,9060,,2h   31m,Explicit units
-2026-09-16,Chyna Elias,Chyna Elias,1961,,32min 41sec,Explicit units
-2026-09-16,Jason Hockett,Jason Hockett,4105,,1:08:25,Explicit h:mm:ss
-2026-09-16,Jenny Kimerling,Jenny Kimerling,660,,11 minutes,Explicit units
-2026-09-16,Jenny Kimerling,Jenny Kimerling,1500,,25 Minutes,Explicit units
-2026-09-16,Kelly Householder,Kelly Householder,2058,Account related call via other system,0:34:18,"From call-log screenshots supplied by Tim Ramos, Oct 2026"
-2026-09-16,Mariel Rosa Hernandez,Mariel Rosa Hernandez,1350,,22:30,ASSUMED mm:ss
-2026-09-16,Summer Rima,Summer Rima,6480,,1 hour and 48 minutes,Explicit units
-2026-09-17,Brittany Hohensee,Brittany Hohensee,3501,,58m 21s,Explicit units
-2026-09-17,Jenny Kimerling,Jenny Kimerling,1440,,24 minutes,Explicit units
-2026-09-17,Katherine Sanchez Perez,Katherine A. Sanchez Perez,2757,,45 min 57 seg,Explicit units
-2026-09-17,Staci Maples (MAPLES01),Staci Maples,1560,,26 minutes,Explicit units
-2026-09-18,Jonathan Miles,Jonathan Miles,3780,,63,ASSUMED minutes
-2026-09-18,Ladonna Williams,La'Donna Williams,2820,,47 min,Explicit units
-2026-09-18,Mark Hayes,Mark Hayes,1033,,17:13,ASSUMED mm:ss
-2026-09-18,William King,Will King,1951,,32.31,ASSUMED decimal means mm.ss
-2026-09-18,William King,Will King,2050,,34.1,ASSUMED decimal means mm.ss
-2026-09-21,Haley Mitchell,Haley Mitchell,634,,10:34,ASSUMED mm:ss
-2026-09-21,Jonathan Miles,Jonathan Miles,780,,13,ASSUMED minutes
-2026-09-21,Katherine Sanchez Perez,Katherine A. Sanchez Perez,1822,,30 min 22 seg,Explicit units
-2026-09-21,Kelly Householder,Kelly Householder,5495,Account related call via other system,1:31:35,"From call-log screenshots supplied by Tim Ramos, Oct 2026"
-2026-09-22,Hunter Leake,Hunter Leake,2651,,44:11,ASSUMED mm:ss
-2026-09-22,Katherine Sanchez Perez,Katherine A. Sanchez Perez,2081,,34 min 41 seg,Explicit units
-2026-09-22,Kelly Householder,Kelly Householder,8465,Account related call via other system,2:21:05,"From call-log screenshots supplied by Tim Ramos, Oct 2026"
-2026-09-22,Madison McCaskey,Madison McCaskey,3720,,1:02:00,Explicit h:mm:ss
-2026-09-23,Chyna Elias,Chyna Elias,903,,15min 3sec,Explicit units
-2026-09-23,Holly Fatla,Holly Koehn,3840,,1hr 4m,Explicit units
-2026-09-23,Jonathan Miles,Jonathan Miles,540,,9,ASSUMED minutes
-2026-09-23,Staci Maples (MAPLES01),Staci Maples,600,,10 Minutes,Explicit units
-2026-09-24,Brittany Hohensee,Brittany Hohensee,1440,,24m,ASSUMED minutes from note
-2026-09-24,Chyna Elias,Chyna Elias,609,,10min 9sec,Explicit units
-2026-09-24,Chyna Elias,Chyna Elias,3720,,1hr 2min,Explicit units
-2026-09-24,Jaclyn Allen,Jaclyn Allen,1290,,21.3,ASSUMED decimal means mm.ss
-2026-09-24,Jaclyn Allen,Jaclyn Allen,896,,14.56,ASSUMED decimal means mm.ss
-2026-09-24,Staci Maples (MAPLES01),Staci Maples,15596,,4 Hrs 19 Min 56 seconds,Explicit units
-2026-09-24,Staci Maples (MAPLES01),Staci Maples,1260,,21 minutes,Explicit units
-2026-09-24,Taylor Sloan,Taylor Sloan,1126,,18:46,ASSUMED mm:ss
-2026-09-25,Brittany Hohensee,Brittany Hohensee,4860,,1h 21m,Explicit units
-2026-09-25,Brittany Hohensee,Brittany Hohensee,2340,,39 minutes,Explicit units
-2026-09-25,Chyna Elias,Chyna Elias,2400,,40mins,Explicit units
-2026-09-25,Holly Fatla,Holly Koehn,1491,,24m 51s,Explicit units
-2026-09-25,Jason Hockett,Jason Hockett,1967,,32:47,ASSUMED mm:ss
-2026-09-25,Kelly Householder,Kelly Householder,1055,Account related call via other system,0:17:35,"From call-log screenshots supplied by Tim Ramos, Oct 2026"
-2026-09-25,Mark Hayes,Mark Hayes,1904,,31:44,ASSUMED mm:ss
-2026-09-28,Jonathan Miles,Jonathan Miles,1200,,20,ASSUMED minutes
-2026-09-28,Taylor Sloan,Taylor Sloan,829,,13:49,ASSUMED mm:ss
-2026-09-29,Katherine Sanchez Perez,Katherine A. Sanchez Perez,5578,,1 hour 32 mint 58 sec,Explicit units
-2026-09-29,Katherine Sanchez Perez,Katherine A. Sanchez Perez,5578,,1:32:58,Explicit h:mm:ss
-2026-09-29,Kelly Householder,Kelly Householder,3193,Account related call via other system,0:53:13,"From call-log screenshots supplied by Tim Ramos, Oct 2026"
-2026-09-29,Nicole Ozoria Minaya,Nicole Ozoria Minaya,2040,,34 Minutes,Explicit units
-2026-09-30,Chyna Elias,Chyna Elias,2563,Account related call via other system,42min 43sec,Explicit units
-2026-09-30,Katherine Sanchez Perez,Katherine A. Sanchez Perez,246,,4 Min 6 seg,Explicit units
-2026-09-30,Katherine Sanchez Perez,Katherine A. Sanchez Perez,279,,4 mnt 39 sec,Explicit units
-2026-09-30,Kelly Householder,Kelly Householder,866,Account related call via other system,0:14:26,"From call-log screenshots supplied by Tim Ramos, Oct 2026"
-2026-09-30,Pedro Jimenez Medina,Pedro Jimenez Medina,3600,,1 hour,Explicit units
-2026-10-01,Brittany Hohensee,Brittany Hohensee,4380,,1h 13m,Explicit units
-2026-10-01,Chyna Elias,Chyna Elias,2681,Account related call via other system,44min 41sec,Explicit units
-2026-10-01,Chyna Elias,Chyna Elias,797,Account related call via other system,13min 17sec,Explicit units
-2026-10-01,Chyna Elias,Chyna Elias,4380,Account related call via other system,1hr 13min,Explicit units
-2026-10-01,Donny Dishmey Febles,Donny Dishmey Febles,2637,,43:57,ASSUMED mm:ss
-2026-10-01,Haley Mitchell,Haley Mitchell,1559,Account related call via other system,25:59,ASSUMED mm:ss
-2026-10-01,Jasmine McLain,Jasmine McLain,240,,4 min - disconnected with client and it disconnected 8x8 discussion continue with BA,Explicit units
-2026-10-01,Keila Moreno Mercado,Keila Moreno,3480,,58 minutes,Explicit units
-2026-10-01,Lisbeth Cruz Marte,Lisbeth Cruz Marte,3479,Account related call via other system,57m 59s,Explicit units
-2026-10-01,Tina Stone,Tina Stone,258,Account related call via other system,4m 18s,Explicit units
-2026-10-01,Tina Stone,Tina Stone,2896,8x8 Issue,48m 16s,Explicit units
-2026-10-02,Erika Hubbard,Erika Hubbard,780,Account related call via other system,13,ASSUMED minutes
-2026-10-02,Jasmine McLain,Jasmine McLain,401,Account related call via other system,6m 41s,Explicit units
-2026-10-02,Katherine Sanchez Perez,Katherine A. Sanchez Perez,345,Account related call via other system,5 min 45 sec,Explicit units
-2026-10-02,Katherine Sanchez Perez,Katherine A. Sanchez Perez,2883,Account related call via other system,48 Min 3 sec,Explicit units
-2026-10-02,Mark Hayes,Mark Hayes,2399,Account related call via other system,39:59,ASSUMED mm:ss
-2026-10-02,Staci Maples (MAPLES01),Staci Maples,495,Account related call via other system,8 min 15s,Explicit units
-2026-10-05,Holly Fatla,Holly Koehn,621,Account related call via other system,10m 21s,Explicit units
-2026-10-05,Jason Hockett,Jason Hockett,4199,Account related call via other system,1:09:59,Explicit h:mm:ss
-2026-10-05,Ruchi Sharma,Ruchi Sharma,900,8x8 Issue,15 mins,Explicit units
-2026-10-05,Staci Maples (MAPLES01),Staci Maples,837,Account related call via other system,13 minutes 57 sec,Explicit units
-2026-10-05,Summer Rima,Summer Rima,1560,Account related call via other system,26,ASSUMED minutes
-2026-10-05,Summer Rima,Summer Rima,1560,Account related call via other system,26,ASSUMED minutes
-2026-10-05,William King,Will King,622,Account related call via other system,10:22,ASSUMED mm:ss
-2026-10-06,Donny Dishmey Febles,Donny Dishmey Febles,2637,Account related call via other system,43:57,ASSUMED mm:ss
-2026-10-06,Donny Dishmey Febles,Donny Dishmey Febles,689,Account related call via other system,11:29,ASSUMED mm:ss
-2026-10-06,Keila Moreno Mercado,Keila Moreno,2340,Account related call via other system,39 minutes,Explicit units
-2026-10-06,Keila Moreno Mercado,Keila Moreno,3600,Account related call via other system,1 Hour,Explicit units
-2026-10-06,Lisbeth Cruz Marte,Lisbeth Cruz Marte,2826,8x8 Issue,47 6s,"47 min 06 sec, confirmed by Tim Ramos Nov 2026"
-2026-10-06,Yenifer Medina Perez,Yenifer Medina,700,Account related call via other system,11 minutes 40 secs,Explicit units
-2026-10-06,Yenifer Medina Perez,Yenifer Medina,420,Account related call via other system,7 min,Explicit units
-2026-10-07,Madison McCaskey,Madison McCaskey,1860,8x8 Issue,31 min,Explicit units
-2026-10-07,Mark Hayes,Mark Hayes,1928,Account related call via other system,32:08,ASSUMED mm:ss
-2026-10-07,Staci Maples (MAPLES01),Staci Maples,5971,8x8 Issue,1hr 39min 31sec,Explicit units
-2026-10-08,Madison McCaskey,Madison McCaskey,2503,Account related call via other system,41:43,ASSUMED mm:ss
-2026-10-08,Mark Hayes,Mark Hayes,1027,Account related call via other system,17:07,ASSUMED mm:ss
-2026-10-08,Staci Maples (MAPLES01),Staci Maples,2254,Account related call via other system,37min 34sec,Explicit units
-2026-10-08,Summer Rima,Summer Rima,2220,Account related call via other system,37,ASSUMED minutes
-2026-10-08,Yenifer Medina Perez,Yenifer Medina,960,Account related call via other system,16 min,Explicit units
-2026-10-09,Holly Fatla,Holly Koehn,3276,Account related call via other system,54m 36s,Explicit units
-2026-10-09,Ladonna Williams,La'Donna Williams,2160,Account related call via other system,36,ASSUMED minutes
-2026-10-09,Lorenz Marsh,Lorenz Marsh,2520,8x8 Issue,42 minutes,Explicit units
-2026-10-12,Haley Mitchell,Haley Mitchell,299,Account related call via other system,4:59,ASSUMED mm:ss
-2026-10-12,Mark Hayes,Mark Hayes,1171,Account related call via other system,19:31,ASSUMED mm:ss
-2026-10-12,Staci Maples (MAPLES01),Staci Maples,738,Account related call via other system,12 minutes 18 seconds,Explicit units
-2026-10-12,Summer Rima,Summer Rima,1980,Account related call via other system,33,ASSUMED minutes
-2026-10-12,Teresa Gregorio,Teresa Gregorio,544,Account related call via other system,9m 4s,Explicit units
-2026-10-12,Teresa Gregorio,Teresa Gregorio,1558,Account related call via other system,25m 58s,Explicit units
-2026-10-13,Donny Dishmey Febles,Donny Dishmey Febles,3277,Account related call via other system,54:37,ASSUMED mm:ss
-2026-10-13,Ruchi Sharma,Ruchi Sharma,1200,8x8 Issue,20 Mins,Explicit units
-2026-10-13,Ruchi Sharma,Ruchi Sharma,1320,8x8 Issue,22Min,Explicit units
-2026-10-13,Teresa Gregorio,Teresa Gregorio,759,Account related call via other system,12m 39s,Explicit units
-2026-10-13,Yenifer Medina Perez,Yenifer Medina,1380,Account related call via other system,23 minutes,Explicit units
-2026-10-14,Holly Fatla,Holly Koehn,188,Account related call via other system,3m 8s,Explicit units
-2026-10-14,Holly Fatla,Holly Koehn,1762,Account related call via other system,29m 22s,Explicit units
-2026-10-14,Hunter Leake,Hunter Leake,5580,Account related call via other system,1:33,"1 hr 33 min, confirmed by Tim Ramos Nov 2026"
-2026-10-14,Jasmine McLain,Jasmine McLain,3486,Account related call via other system,58m 6s,Explicit units
-2026-10-14,Jason Hockett,Jason Hockett,1114,Account related call via other system,18:34,ASSUMED mm:ss
-2026-10-14,Staci Maples (MAPLES01),Staci Maples,477,Account related call via other system,7 minutes 57 seconds,Explicit units
-2026-10-14,Teresa Gregorio,Teresa Gregorio,556,Account related call via other system,9m 16s,Explicit units
-2026-10-14,William King,Will King,2397,Account related call via other system,39.57,ASSUMED decimal means mm.ss
-2026-10-15,Brittany Hohensee,Brittany Hohensee,2640,Account related call via other system,44m,ASSUMED minutes from note
-2026-10-15,Chyna Elias,Chyna Elias,1474,Account related call via other system,24min 34sec,Explicit units
-2026-10-15,Chyna Elias,Chyna Elias,2636,Account related call via other system,43min 56sec,Explicit units
-2026-10-16,Alicia Battiata,Alicia Battiata,1507,8x8 Issue,25:07,ASSUMED mm:ss
-2026-10-16,Alicia Battiata,Alicia Battiata,2967,8x8 Issue,00:49:27,Explicit h:mm:ss
-2026-10-16,Brittany Hohensee,Brittany Hohensee,4980,Account related call via other system,1hr 23m,Explicit units
-2026-10-16,Yenifer Medina Perez,Yenifer Medina,3960,Account related call via other system,1 hour 6 min,Explicit units
-2026-10-19,Katherine Sanchez Perez,Katherine A. Sanchez Perez,929,Account related call via other system,15 min 29 sec,Explicit units
-2026-10-19,Madison McCaskey,Madison McCaskey,1739,Account related call via other system,28:59,ASSUMED mm:ss
-2026-10-19,Madison McCaskey,Madison McCaskey,6120,Account related call via other system,1:42:00,Explicit h:mm:ss
-2026-10-19,Yenifer Medina Perez,Yenifer Medina,2445,Account related call via other system,40 min 45 secs,Explicit units
-2026-10-19,Yenifer Medina Perez,Yenifer Medina,900,Account related call via other system,15 min,Explicit units
-2026-10-20,Alicia Battiata,Alicia Battiata,1938,Account related call via other system,32:18,ASSUMED mm:ss
-2026-10-20,Chyna Elias,Chyna Elias,2073,Account related call via other system,34min 33sec,Explicit units
-2026-10-20,Chyna Elias,Chyna Elias,1611,Account related call via other system,26min 51sec,Explicit units
-2026-10-20,Holly Fatla,Holly Koehn,794,Account related call via other system,13m 14s,Explicit units
-2026-10-20,Holly Fatla,Holly Koehn,2390,Account related call via other system,39m 50s,Explicit units
-2026-10-20,Jenny Kimerling,Jenny Kimerling,3000,Account related call via other system,50 minutes Call ran to 4:50,Explicit units
-2026-10-20,Madison McCaskey,Madison McCaskey,8880,Account related call via other system,2:28:00,Explicit h:mm:ss
-2026-10-21,Chyna Elias,Chyna Elias,2361,Account related call via other system,39min 21sec,Explicit units
-2026-10-21,Haley Mitchell,Haley Mitchell,1166,Account related call via other system,19:26,ASSUMED mm:ss
-2026-10-21,Hunter Leake,Hunter Leake,2018,Account related call via other system,33:38,ASSUMED mm:ss
-2026-10-21,Ruchi Sharma,Ruchi Sharma,1200,8x8 Issue,20 Mins,Explicit units
-2026-10-21,Ruchi Sharma,Ruchi Sharma,2700,8x8 Issue,45 mins,Explicit units
-2026-10-22,Alicia Battiata,Alicia Battiata,1509,Account related call via other system,25:09,ASSUMED mm:ss
-2026-10-22,Erika Hubbard,Erika Hubbard,1241,Account related call via other system,20:41,ASSUMED mm:ss
-2026-10-22,Haley Mitchell,Haley Mitchell,4140,Account related call via other system,1 hour 9 minutes,Explicit units
-2026-10-22,Haley Mitchell,Haley Mitchell,1195,Account related call via other system,19:55,ASSUMED mm:ss
-2026-10-22,Katherine Sanchez Perez,Katherine A. Sanchez Perez,5390,Account related call via other system,1 hour 29 Min 50 sec,Explicit units
-2026-10-22,Keila Moreno Mercado,Keila Moreno,4500,Account related call via other system,1 hour 15 minutes,Explicit units
-2026-10-22,Yenifer Medina Perez,Yenifer Medina,1500,Account related call via other system,25 min,Explicit units
-2026-10-22,Yenifer Medina Perez,Yenifer Medina,4500,Account related call via other system,1 hour 15 mins,Explicit units
-2026-10-23,Mark Hayes,Mark Hayes,2223,Account related call via other system,37:03,ASSUMED mm:ss
-2026-10-23,Teresa Gregorio,Teresa Gregorio,5700,Account related call via other system,1h 35m,Explicit units
-2026-10-26,Haley Mitchell,Haley Mitchell,951,Account related call via other system,15:51,ASSUMED mm:ss
-2026-10-26,Hunter Leake,Hunter Leake,4620,Account related call via other system,1 hr 17 min,Explicit units
-2026-10-26,Jenny Kimerling,Jenny Kimerling,1440,Account related call via other system,24 minutes,Explicit units
-2026-10-26,Katherine Sanchez Perez,Katherine A. Sanchez Perez,8501,Client Called Directly,2 h 21 m 41 s,Explicit units
-2026-10-26,Taylor Sloan,Taylor Sloan,1506,Account related call via other system,25:6,FLAG single-digit seconds
-2026-10-27,Alicia Battiata,Alicia Battiata,4296,Account related call via other system,1:11:36,Explicit h:mm:ss
-2026-10-27,Chyna Elias,Chyna Elias,960,Account related call via other system,16min,Explicit units
-2026-10-27,Chyna Elias,Chyna Elias,1980,Account related call via other system,33min,Explicit units
-2026-10-27,Glenys Rodriguez,Glenys Rodriguez Gomez,71,Account related call via other system,1:11,"1 min 11 sec, confirmed by Tim Ramos Nov 2026"
-2026-10-27,Holly Fatla,Holly Koehn,2629,Account related call via other system,43m 49s,Explicit units
-2026-10-27,Jasmine McLain,Jasmine McLain,316,Account related call via other system,5m 16s,Explicit units
-2026-10-27,Taylor Sloan,Taylor Sloan,3120,8x8 Issue,52 minutes,Explicit units
-2026-10-27,Taylor Sloan,Taylor Sloan,600,8x8 Issue,10 minutes,Explicit units
-2026-10-27,Tina Stone,Tina Stone,960,Account related call via other system,16 mins,Explicit units
-2026-10-28,Chyna Elias,Chyna Elias,2640,Account related call via other system,44min,Explicit units
-2026-10-28,Glenys Rodriguez,Glenys Rodriguez Gomez,1579,Account related call via other system,26:19,ASSUMED mm:ss
-2026-10-28,Jasmine McLain,Jasmine McLain,1663,Account related call via other system,27m 43s,Explicit units
-2026-10-28,Jenny Kimerling,Jenny Kimerling,2940,Account related call via other system,49 minutes,Explicit units
-2026-10-28,Jonathan Miles,Jonathan Miles,1500,Account related call via other system,25,ASSUMED minutes
-2026-10-28,Jonathan Miles,Jonathan Miles,840,Account related call via other system,14,ASSUMED minutes
-2026-10-28,Madison McCaskey,Madison McCaskey,2640,Account related call via other system,44:00,ASSUMED mm:ss
-2026-10-28,Madison McCaskey,Madison McCaskey,1911,Account related call via other system,31:51,ASSUMED mm:ss
-2026-10-28,Scott Jennings,Scott Jennings,3470,Account related call via other system,57:50,ASSUMED mm:ss
-2026-10-28,Taylor Sloan,Taylor Sloan,1440,8x8 Issue,24:00,ASSUMED mm:ss
-2026-10-29,Erika Hubbard,Erika Hubbard,1860,8x8 Issue,31 mins,Explicit units
-2026-10-29,Holly Fatla,Holly Koehn,793,Account related call via other system,13m 13s,Explicit units
-2026-10-29,Jasmine McLain,Jasmine McLain,566,Account related call via other system,9a 26s,"9 min 26 sec, confirmed by Tim Ramos Nov 2026"
-2026-10-29,Jason Hockett,Jason Hockett,3458,Account related call via other system,57:38,ASSUMED mm:ss
-2026-10-29,Scott Jennings,Scott Jennings,6359,Account related call via other system,01:45:59,Explicit h:mm:ss
-2026-10-29,Stephanie Stalone (STALOS01),Stephanie Noffsinger,3313,Account related call via other system,55.13,ASSUMED decimal means mm.ss
-2026-10-30,Brittany Hohensee,Brittany Hohensee,1320,Account related call via other system,22m,ASSUMED minutes from note
-2026-10-30,Jason Hockett,Jason Hockett,3885,Account related call via other system,1:04:45,Explicit h:mm:ss
-2026-10-30,Mark Hayes,Mark Hayes,1850,Account related call via other system,30:50,ASSUMED mm:ss
-2026-11-02,Brittany Hohensee,Brittany Hohensee,2536,Account related call via other system,00:42:16,Explicit h:mm:ss
-2026-11-02,Casey Nugent,Casey Nugent,2160,Account related call via other system,36 minutes,Explicit units
-2026-11-02,Keila Moreno Mercado,Keila Moreno,1800,8x8 Issue,30 minutes,Explicit units
-2026-11-03,Brittany Hohensee,Brittany Hohensee,1291,Account related call via other system,00:21:31,Explicit h:mm:ss
-2026-11-03,Casey Nugent,Casey Nugent,2100,Account related call via other system,00:35:00,Explicit h:mm:ss
-2026-11-03,Lauren Crutchfield,Lauren Crutchfield,1141,Account related call via other system,19 minutes and 1 second,Explicit units
-2026-11-03,William King,Will King,1252,Account related call via other system,00:20:52,Explicit h:mm:ss
-2026-11-04,Alicia Battiata,Alicia Battiata,2002,8x8 Issue,00:33:22,Explicit h:mm:ss
-2026-11-04,Brittany Hohensee,Brittany Hohensee,972,Account related call via other system,00:16:12,Explicit h:mm:ss
-2026-11-04,Jenny Kimerling,Jenny Kimerling,1200,Client Called Directly,00:20:00,Explicit h:mm:ss
-2026-11-04,Sydney Pacheco,Sydney Pacheco,2226,Account related call via other system,00:37:06,Explicit h:mm:ss
-2026-11-04,William King,Will King,1384,Account related call via other system,00:23:04,Explicit h:mm:ss
-2026-11-04,Chyna Elias,Chyna Elias,606,Account related call via other system,00:10:06,Explicit h:mm:ss; submitted Nov 16
-2026-11-05,Lisbeth Cruz Marte,Lisbeth Cruz Marte,3899,Account related call via other system,01:04:59,Explicit h:mm:ss
-2026-11-05,Summer Rima,Summer Rima,3780,8x8 Issue,01:03:00,"Explicit h:mm:ss; corrected in Asana Nov 13 (was 103, read as 103 min)"
-2026-11-05,Teresa Gregorio,Teresa Gregorio,729,Account related call via other system,00:12:09,Explicit h:mm:ss; corrected in Asana Nov 30 (was 12m 29s)
-2026-11-05,Teresa Gregorio,Teresa Gregorio,2700,8x8 Issue,00:45:00,Explicit units; Reliable Surveys
-2026-11-06,Brittany Hohensee,Brittany Hohensee,6252,8x8 Issue,01:44:12,Explicit h:mm:ss
-2026-11-06,Holly Fatla,Holly Koehn,960,Account related call via other system,16m,ASSUMED minutes from note
-2026-11-06,Hunter Leake,Hunter Leake,3309,Account related call via other system,55:09:00,"55 min 09 sec, confirmed by Tim Ramos Nov 2026"
-2026-11-06,Mark Hayes,Mark Hayes,1714,8x8 Issue,28:34,ASSUMED mm:ss
-2026-11-06,Mark Hayes,Mark Hayes,1744,Account related call via other system,29:04,ASSUMED mm:ss
-2026-11-06,Mark Hayes,Mark Hayes,1731,8x8 Issue,28:51,ASSUMED mm:ss
-2026-11-09,Brittany Hohensee,Brittany Hohensee,4466,Account related call via other system,01:14:26,Explicit h:mm:ss
-2026-11-09,Brittany Hohensee,Brittany Hohensee,972,Account related call via other system,00:16:12,Explicit h:mm:ss
-2026-11-09,Taylor Sloan,Taylor Sloan,2940,8x8 Issue,00:49:00,Explicit h:mm:ss; confirmed in Asana Nov 16 (was 49)
-2026-11-09,William King,Will King,1536,Account related call via other system,00:25.36,FLAG mixed separators; read as 25m36s
-2026-11-09,Chyna Elias,Chyna Elias,1860,Account related call via other system,00:31:00,Explicit h:mm:ss; submitted Nov 16
-2026-11-10,Erika Hubbard,Erika Hubbard,2402,8x8 Issue,00:40:02,Explicit h:mm:ss
-2026-11-10,Teresa Gregorio,Teresa Gregorio,584,Account related call via other system,9m 44s,Explicit units
-2026-11-10,Teresa Gregorio,Teresa Gregorio,785,Account related call via other system,13m 5s,Explicit units
-2026-11-11,Hunter Leake,Hunter Leake,5507,Account related call via other system,01:31:47,Explicit h:mm:ss
-2026-11-12,Teresa Gregorio,Teresa Gregorio,601,Account related call via other system,10m 1s,Explicit units; possible duplicate of next row (same account)
-2026-11-12,Teresa Gregorio,Teresa Gregorio,509,Account related call via other system,8m 29s,Explicit units
-2026-11-12,Teresa Gregorio,Teresa Gregorio,601,Account related call via other system,10m 1s,Explicit units; possible duplicate of earlier row (same account)
-2026-11-12,Teresa Gregorio,Teresa Gregorio,745,Account related call via other system,12m 25s,Explicit units
-2026-11-12,Holly Fatla,Holly Koehn,3192,Account related call via other system,00:53:12,Explicit h:mm:ss
-2026-11-12,Holly Fatla,Holly Koehn,1961,Account related call via other system,00:32:41,Explicit h:mm:ss
-2026-11-12,Jasmine McLain,Jasmine McLain,1314,Account related call via other system,00:21:54,Explicit h:mm:ss
-2026-11-12,Jasmine McLain,Jasmine McLain,332,Account related call via other system,00:05:32,Explicit h:mm:ss
-2026-11-12,Chyna Elias,Chyna Elias,1108,Account related call via other system,00:18:28,Explicit h:mm:ss; submitted Nov 16
-2026-11-12,Chyna Elias,Chyna Elias,2681,Account related call via other system,00:44:41,Explicit h:mm:ss; submitted Nov 16
-2026-11-13,Haley Mitchell,Haley Mitchell,4715,Account related call via other system,01:18:35,Explicit h:mm:ss
-2026-11-13,Holly Fatla,Holly Koehn,1283,Account related call via other system,00:21:23,Explicit h:mm:ss
-2026-11-13,Jenny Kimerling,Jenny Kimerling,1620,8x8 Issue,00:27:00,Explicit h:mm:ss
-2026-11-13,Glenys Rodriguez,Glenys Rodriguez Gomez,2212,Account related call via other system,00:36:52,Explicit h:mm:ss; same account and length as Yenifer Medina (shared call)
-2026-11-13,Yenifer Medina Perez,Yenifer Medina,2212,Account related call via other system,00:36:52,Explicit h:mm:ss; same account and length as Glenys Rodriguez (shared call)
-2026-11-13,Lauren Crutchfield,Lauren Crutchfield,642,Account related call via other system,00:10:42,Explicit h:mm:ss
-2026-11-13,Lisbeth Cruz Marte,Lisbeth Cruz Marte,900,8x8 Issue,15 mins,Explicit units; submitted Nov 18
-2026-11-13,Haley Mitchell,Haley Mitchell,1658,8x8 Issue,00:27:38,Explicit h:mm:ss; submitted Nov 17
-2026-11-16,Sydney Pacheco,Sydney Pacheco,3500,Account related call via other system,00:58:20,Explicit h:mm:ss
-2026-11-16,Chyna Elias,Chyna Elias,1380,Account related call via other system,00:23:00,Explicit h:mm:ss
-2026-11-16,Chyna Elias,Chyna Elias,1942,Account related call via other system,00:32:22,Explicit h:mm:ss
-2026-11-16,Taylor Sloan,Taylor Sloan,1972,Account related call via other system,32:52,ASSUMED mm:ss
-2026-11-17,Lisbeth Cruz Marte,Lisbeth Cruz Marte,4360,8x8 Issue,01:12:40,Explicit h:mm:ss
-2026-11-17,Glenys Rodriguez,Glenys Rodriguez Gomez,4980,8x8 Issue,01:23:00,Explicit h:mm:ss; corrected in Asana Nov 20 (was 01:23)
-2026-11-17,Madison McCaskey,Madison McCaskey,3617,Account related call via other system,1:00:17,Explicit h:mm:ss
-2026-11-17,Holly Fatla,Holly Koehn,1924,8x8 Issue,00:32:04,Explicit h:mm:ss
-2026-11-17,Holly Fatla,Holly Koehn,1164,Account related call via other system,00:19:24,Explicit h:mm:ss
-2026-11-17,Holly Fatla,Holly Koehn,3600,Account related call via other system,01:00:00,Explicit h:mm:ss
-2026-11-17,Brittany Hohensee,Brittany Hohensee,1852,Account related call via other system,00:30:52,Explicit h:mm:ss
-2026-11-17,Sydney Pacheco,Sydney Pacheco,1901,Account related call via other system,00:31:41,Explicit h:mm:ss
-2026-11-17,Sydney Pacheco,Sydney Pacheco,1343,Account related call via other system,00:22:23,Explicit h:mm:ss
-2026-11-18,Madison McCaskey,Madison McCaskey,4206,8x8 Issue,01:10:06,Explicit h:mm:ss
-2026-11-18,Brittany Hohensee,Brittany Hohensee,1370,Account related call via other system,00:22:50,Explicit h:mm:ss
-2026-11-18,Brittany Hohensee,Brittany Hohensee,3660,8x8 Issue,01:01:00,Explicit h:mm:ss
-2026-11-18,Brittany Hohensee,Brittany Hohensee,4500,8x8 Issue,01:15:00,Explicit h:mm:ss
-2026-11-18,Antonio Perez,Antonio Perez,4664,Account related call via other system,01:17:44,Explicit h:mm:ss
-2026-11-18,Taylor Sloan,Taylor Sloan,620,Account related call via other system,10:20,ASSUMED mm:ss
-2026-11-19,William King,Will King,1958,Account related call via other system,00:32:38,Explicit h:mm:ss
-2026-11-19,Chyna Elias,Chyna Elias,1020,Account related call via other system,00:17:00,Explicit h:mm:ss
-2026-11-19,Jasmine McLain,Jasmine McLain,715,Account related call via other system,00:11:55,Explicit h:mm:ss
-2026-11-19,Jasmine McLain,Jasmine McLain,435,Account related call via other system,00:07:15,Explicit h:mm:ss
-2026-11-20,Holly Fatla,Holly Koehn,1203,Account related call via other system,00:20:03,Explicit h:mm:ss
-2026-11-20,Holly Fatla,Holly Koehn,1837,Account related call via other system,00:30:37,Explicit h:mm:ss
-2026-11-20,Jaclyn Allen,Jaclyn Allen,1416,Account related call via other system,00.23.36,FLAG periods as separators; read as 23m36s
-2026-11-20,Jaclyn Allen,Jaclyn Allen,3153,Account related call via other system,00:52.33,FLAG mixed separators; read as 52m33s
-2026-11-20,Donny Dishmey Febles,Donny Dishmey Febles,783,Account related call via other system,00:13:03,Explicit h:mm:ss
-2026-11-23,Brittany Hohensee,Brittany Hohensee,1810,Account related call via other system,00:30:10,Explicit h:mm:ss
-2026-11-23,Mansi Aggarwal,Mansi Aggarwal,2700,Account related call via other system,45 mins,Explicit units
-2026-11-24,Pedro Jimenez Medina,Pedro Jimenez Medina,1582,Account related call via other system,00:26:22,Explicit h:mm:ss; corrected in Asana Nov 30 (was 00:25:00)
-2026-11-25,Mansi Aggarwal,Mansi Aggarwal,4500,Account related call via other system,01:15:00,Explicit h:mm:ss
-2026-11-26,Mansi Aggarwal,Mansi Aggarwal,3600,Account related call via other system,01:00:00,Explicit h:mm:ss
-2026-11-30,Jasmine McLain,Jasmine McLain,165,Account related call via other system,00:02:45,Explicit h:mm:ss
-2026-12-01,Lisbeth Cruz Marte,Lisbeth Cruz Marte,718,8x8 Issue,00:11:58,"Explicit h:mm:ss; same account as the 00:10:51 record that day (PRV Tree Service), possible duplicate"
-2026-12-01,Lisbeth Cruz Marte,Lisbeth Cruz Marte,651,8x8 Issue,00:10:51,"Explicit h:mm:ss; same account as the 00:11:58 record that day (PRV Tree Service), possible duplicate"
-2026-12-01,Keila Moreno Mercado,Keila Moreno,2100,8x8 Issue,00:35:00,Explicit h:mm:ss
-2026-12-02,Mansi Aggarwal,Mansi Aggarwal,2700,8x8 Issue,45 mins,Explicit units
-2026-12-02,Mansi Aggarwal,Mansi Aggarwal,3120,Account related call via other system,00:52:00,Explicit h:mm:ss
-2026-12-02,Mansi Aggarwal,Mansi Aggarwal,2100,8x8 Issue,00:35:00,Explicit h:mm:ss
-2026-12-02,Summer Rima,Summer Rima,1855,Account related call via other system,00:30:55,Explicit h:mm:ss
-2026-12-02,Kelly Householder,Kelly Householder,2334,Account related call via other system,00:38:54,Explicit h:mm:ss
-2026-12-02,Holly Fatla,Holly Koehn,2620,Account related call via other system,00:43:40,Explicit h:mm:ss
-2026-12-02,Jonathan Miles,Jonathan Miles,2340,Account related call via other system,39,ASSUMED minutes
-2026-12-02,Jonathan Miles,Jonathan Miles,2760,Account related call via other system,46,ASSUMED minutes
-2026-12-02,Haley Mitchell,Haley Mitchell,3411,Account related call via other system,00:56:51,Explicit h:mm:ss
-2026-12-02,Lauren Crutchfield,Lauren Crutchfield,625,Account related call via other system,00:10:25,Explicit h:mm:ss
-2026-12-03,Mansi Aggarwal,Mansi Aggarwal,7500,Account related call via other system,02:05:00,Explicit h:mm:ss
+date,agent,asana_csm,seconds,reason,length_text,confidence,task_id
+2026-07-31,Ruchi Sharma,Ruchi Sharma,1800,8x8 Issue,30 mins,Explicit units,1217207208883701
+2026-08-03,Madison McCaskey,Madison McCaskey,2493,,41:33,ASSUMED mm:ss,1217602106286630
+2026-08-04,Ruchi Sharma,Ruchi Sharma,3000,8x8 Issue,50 Mins,Explicit units,1217207445605463
+2026-08-06,Brittany Hohensee,Brittany Hohensee,4800,Account related call via other system,1h 20m,Explicit units,1217254335537117
+2026-08-06,Jasmine McLain,Jasmine McLain,2674,Account related call via other system,44m 34s,Explicit units,1217255957850928
+2026-08-06,Jonathan Miles,Jonathan Miles,1920,Account related call via other system,32,ASSUMED minutes,1217256993929605
+2026-08-06,Keila Moreno Mercado,Keila Moreno,2400,8x8 Issue,40 minutes,Explicit units,1217249016011389
+2026-08-06,Kelly Householder,Kelly Householder,3502,,58:22,ASSUMED mm:ss,1217650831728167
+2026-08-06,Staci Maples (MAPLES01),Staci Maples,2640,Account related call via other system,44 minutes,Explicit units,1217253613508611
+2026-08-10,Hunter Leake,Hunter Leake,3563,,59:23,ASSUMED mm:ss,1217347426952254
+2026-08-10,Jenny Kimerling,Jenny Kimerling,1680,,28 minutes,Explicit units,1217339437276847
+2026-08-10,Mark Hayes,Mark Hayes,1638,,27:18,ASSUMED mm:ss,1217343660994846
+2026-08-11,Alicia Battiata,Alicia Battiata,4020,,1:07:00,Explicit h:mm:ss,1217386439284218
+2026-08-11,David Ostendorf,David Ostendorf,1800,,30 minutes,Explicit units,1217382991937690
+2026-08-11,Jenny Kimerling,Jenny Kimerling,1380,,23 minutes,Explicit units,1217375967100443
+2026-08-11,Jenny Kimerling,Jenny Kimerling,3900,,1 hour and 5 minutes,Explicit units,1217373556944706
+2026-08-11,Jonathan Miles,Jonathan Miles,900,,15,ASSUMED minutes,1217383829148641
+2026-08-11,Jonathan Miles,Jonathan Miles,1800,,30,ASSUMED minutes,1217382314325409
+2026-08-11,Mark Hayes,Mark Hayes,2536,,42:16,ASSUMED mm:ss,1217374888441592
+2026-08-11,William King,Will King,1818,,30.18,ASSUMED decimal means mm.ss,1217383818000504
+2026-08-12,Chyna Elias,Chyna Elias,2682,,44min 42sec,Explicit units,1217431218647367
+2026-08-12,Hunter Leake,Hunter Leake,2068,,34:28,ASSUMED mm:ss,1217430955681687
+2026-08-12,Hunter Leake,Hunter Leake,3245,,54:05,ASSUMED mm:ss,1217428600191525
+2026-08-12,Jenny Kimerling,Jenny Kimerling,2700,,45 minutes,Explicit units,1217420672147683
+2026-08-12,Keila Moreno Mercado,Keila Moreno,1560,,26 minutes,Explicit units,1217430463949473
+2026-08-12,Ruchi Sharma,Ruchi Sharma,1200,,20Mins,Explicit units,1217389868238533
+2026-08-12,Scott Jennings,Scott Jennings,3234,,53:54,ASSUMED mm:ss,1217429037890854
+2026-08-13,Jonathan Miles,Jonathan Miles,900,,15,ASSUMED minutes,1217474029132584
+2026-08-14,Donny Dishmey Febles,Donny Dishmey Febles,1378,,22:58,ASSUMED mm:ss,1217505528109825
+2026-08-14,Hunter Leake,Hunter Leake,1235,,20:35,ASSUMED mm:ss,1217494820022531
+2026-08-14,Scott Jennings,Scott Jennings,3798,,01:03:18,Explicit h:mm:ss,1217503920996452
+2026-08-14,Yenifer Medina Perez,Yenifer Medina,1380,,23 minutes,Explicit units,1217505598681933
+2026-08-17,Hunter Leake,Hunter Leake,3596,,59:56,ASSUMED mm:ss,1217560386945428
+2026-08-17,Jenny Kimerling,Jenny Kimerling,1260,,21 minutes,Explicit units,1217563464025198
+2026-08-17,Jonathan Miles,Jonathan Miles,1800,,30,ASSUMED minutes,1217561952373088
+2026-08-17,Madison McCaskey,Madison McCaskey,5129,,1:25:29,Explicit h:mm:ss,1217602216170928
+2026-08-17,Mark Hayes,Mark Hayes,2589,,43:09,ASSUMED mm:ss,1217554917982355
+2026-08-17,Scott Jennings,Scott Jennings,2873,,47:53,ASSUMED mm:ss,1217557857822744
+2026-08-17,Scott Jennings,Scott Jennings,2682,,44:42,ASSUMED mm:ss,1217557693963548
+2026-08-18,Kelly Householder,Kelly Householder,2269,,37:49,ASSUMED mm:ss,1217651078632556
+2026-08-18,Madison McCaskey,Madison McCaskey,1332,,22:12,ASSUMED mm:ss,1217617192620228
+2026-08-18,William King,Will King,608,,10.08,ASSUMED decimal means mm.ss,1217610509400257
+2026-08-19,Brittany Hohensee,Brittany Hohensee,2952,,00:49:12,Explicit h:mm:ss,1217659901098671
+2026-08-19,Haley Mitchell,Haley Mitchell,2100,,35 minutes,Explicit units,1217656076032676
+2026-08-19,Jenny Kimerling,Jenny Kimerling,4140,,69 minutes,Explicit units,1217679978127561
+2026-08-19,Keila Moreno Mercado,Keila Moreno,1440,,24 minutes,Explicit units,1217657243659613
+2026-08-19,Keila Moreno Mercado,Keila Moreno,3480,,58 minutes,Explicit units,1217652487057595
+2026-08-19,Ladonna Williams,La'Donna Williams,5446,,1:30:46,Explicit h:mm:ss,1217661120714764
+2026-08-19,Mark Hayes,Mark Hayes,2340,,39 minutes,Explicit units,1217660153496994
+2026-08-20,Brittany Hohensee,Brittany Hohensee,2605,,00:43:25,Explicit h:mm:ss,1217699251430797
+2026-08-20,Donny Dishmey Febles,Donny Dishmey Febles,1883,,00:31:23,Explicit h:mm:ss,1217698560157746
+2026-08-20,Donny Dishmey Febles,Donny Dishmey Febles,2724,,00:45:24,Explicit h:mm:ss,1217698017062577
+2026-08-20,Jasmine McLain,Jasmine McLain,4598,,1h 16m 38s,Explicit units,1217689981288262
+2026-08-20,Jonathan Miles,Jonathan Miles,1740,,29,ASSUMED minutes,1217693938782625
+2026-08-21,Erika Hubbard,Erika Hubbard,2935,,48.55,ASSUMED decimal means mm.ss,1217722759780524
+2026-08-21,Jonathan Miles,Jonathan Miles,1680,,28,ASSUMED minutes,1217741214850188
+2026-08-21,Mark Hayes,Mark Hayes,1931,,32:11,ASSUMED mm:ss,1217722611567499
+2026-08-21,Scott Jennings,Scott Jennings,1754,,29:14,ASSUMED mm:ss,1217741126849571
+2026-08-24,Brittany Hohensee,Brittany Hohensee,579,,09:39,ASSUMED mm:ss,1217836380068961
+2026-08-24,Erika Hubbard,Erika Hubbard,3120,,52 mins,Explicit units,1217805833855353
+2026-08-24,Erika Hubbard,Erika Hubbard,1260,,21.00,ASSUMED decimal means mm.ss,1217791783104463
+2026-08-24,Madison McCaskey,Madison McCaskey,5520,,1:32,"1 hr 32 min, confirmed by Tim Ramos Nov 2026",1217799698456724
+2026-08-25,Hunter Leake,Hunter Leake,1965,,32:45,ASSUMED mm:ss,1217844924033605
+2026-08-25,Hunter Leake,Hunter Leake,3987,,1:06:27,Explicit h:mm:ss,1217837626824713
+2026-08-25,Jasmine McLain,Jasmine McLain,1841,,30 m 41 s,Explicit units,1217842426431140
+2026-08-25,Jonathan Miles,Jonathan Miles,1260,,21,ASSUMED minutes,1217844946786024
+2026-08-25,Jonathan Miles,Jonathan Miles,3600,,60,ASSUMED minutes,1217836034824605
+2026-08-25,Jonathan Miles,Jonathan Miles,1620,,27,ASSUMED minutes,1217831977936771
+2026-08-25,Ruchi Sharma,Ruchi Sharma,4500,,75mins,Explicit units,1217809626574715
+2026-08-26,Erika Hubbard,Erika Hubbard,724,,12:04,ASSUMED mm:ss,1217870006987339
+2026-08-26,Holly Fatla,Holly Koehn,2220,,37 min,Explicit units,1217883365354040
+2026-08-26,Holly Fatla,Holly Koehn,1620,,27 min,Explicit units,1217883364536975
+2026-08-26,Jonathan Miles,Jonathan Miles,840,,14,ASSUMED minutes,1217878529093044
+2026-08-26,Mark Hayes,Mark Hayes,2831,,47:11,ASSUMED mm:ss,1217882860223126
+2026-08-26,Pedro Jimenez Medina,Pedro Jimenez Medina,4980,,83 minutes,Explicit units,1218074474024361
+2026-08-26,Summer Rima,Summer Rima,4500,,75,ASSUMED minutes,1217913874130101
+2026-08-26,Summer Rima,Summer Rima,4560,,76,ASSUMED minutes,1217875060535322
+2026-08-27,Jasmine McLain,Jasmine McLain,1278,,21m 18s,Explicit units,1217924849283567
+2026-08-27,Stephanie Stalone (STALOS01),Stephanie Noffsinger,3337,,55.37,ASSUMED decimal means mm.ss,1217949084797957
+2026-08-27,Yenifer Medina Perez,Yenifer Medina,1800,,30 min,Explicit units,1217956600313938
+2026-08-28,Jonathan Miles,Jonathan Miles,2400,,40,ASSUMED minutes,1217958711727277
+2026-08-28,Lisbeth Cruz Marte,Lisbeth Cruz Marte,2657,,44m 17s,Explicit units,1217963139508547
+2026-08-28,William King,Will King,614,,10:14,ASSUMED mm:ss,1217952466573389
+2026-08-28,Yenifer Medina Perez,Yenifer Medina,2640,,44 min,Explicit units,1217962748772562
+2026-08-31,Brittany Hohensee,Brittany Hohensee,3060,,51 minutes,Explicit units,1218033901887373
+2026-08-31,Brittany Hohensee,Brittany Hohensee,1980,,33 minutes,Explicit units,1218033782263725
+2026-08-31,Brittany Hohensee,Brittany Hohensee,1920,,32 minutes,Explicit units,1218033701878483
+2026-08-31,Haley Mitchell,Haley Mitchell,1028,,17:08,ASSUMED mm:ss,1218027419263344
+2026-08-31,Jonathan Miles,Jonathan Miles,480,,8,ASSUMED minutes,1218030754331187
+2026-08-31,Keila Moreno Mercado,Keila Moreno,1080,,18 minutes,Explicit units,1218029200819390
+2026-08-31,Keila Moreno Mercado,Keila Moreno,2160,,36 minutes,Explicit units,1218028975498086
+2026-08-31,Mark Hayes,Mark Hayes,1388,,23:08,ASSUMED mm:ss,1218030124445522
+2026-09-01,Holly Fatla,Holly Koehn,255,,4m 15s,Explicit units,1218072193523474
+2026-09-01,Holly Fatla,Holly Koehn,1375,,22m 55s,Explicit units,1218072178947610
+2026-09-01,Holly Fatla,Holly Koehn,932,,15m 32s,Explicit units,1218072192287760
+2026-09-01,Kelly Householder,Kelly Householder,656,Account related call via other system,0:10:56,"From call-log screenshots supplied by Tim Ramos, Oct 2026",
+2026-09-01,Teresa Gregorio,Teresa Gregorio,12240,,3:24:65,"3 hr 24 min, confirmed by Tim Ramos Nov 2026",1218248321393066
+2026-09-02,Alicia Battiata,Alicia Battiata,1412,,23:32,ASSUMED mm:ss,1218122664697058
+2026-09-02,Brittany Hohensee,Brittany Hohensee,3237,,53:57,ASSUMED mm:ss,1218122593411129
+2026-09-02,Chyna Elias,Chyna Elias,1026,,17min 6sec,Explicit units,1218453081619642
+2026-09-02,Erika Hubbard,Erika Hubbard,2411,,40 mins 11sec,Explicit units,1218104320857017
+2026-09-02,Jonathan Miles,Jonathan Miles,900,,15,ASSUMED minutes,1218111427672765
+2026-09-02,Kelly Householder,Kelly Householder,2349,Account related call via other system,0:39:09,"From call-log screenshots supplied by Tim Ramos, Oct 2026",
+2026-09-02,Madison McCaskey,Madison McCaskey,1147,,19:07,ASSUMED mm:ss,1218122534612137
+2026-09-02,Madison McCaskey,Madison McCaskey,983,,16:23,ASSUMED mm:ss,1218125980894457
+2026-09-02,Mark Hayes,Mark Hayes,1998,,33:18,ASSUMED mm:ss,1218114706220410
+2026-09-02,Sydney Pacheco,Sydney Pacheco,4200,,70 minutes,Explicit units,1218142270733794
+2026-09-03,Alicia Battiata,Alicia Battiata,2557,,42:37,ASSUMED mm:ss,1218197386152059
+2026-09-03,Alicia Battiata,Alicia Battiata,2875,,47:55,ASSUMED mm:ss,1218197474519317
+2026-09-03,Haley Mitchell,Haley Mitchell,3247,,54:07,ASSUMED mm:ss,1218151576889385
+2026-09-03,Keila Moreno Mercado,Keila Moreno,2940,,49 minutes,Explicit units,1218194202750416
+2026-09-03,Keila Moreno Mercado,Keila Moreno,3360,,56 minutes,Explicit units,1218194353030320
+2026-09-03,Pedro Jimenez Medina,Pedro Jimenez Medina,2640,,44 minutes,Explicit units,1218162251688864
+2026-09-03,Stephanie Stalone (STALOS01),Stephanie Noffsinger,1475,,24.35,ASSUMED decimal means mm.ss,1218188171854938
+2026-09-03,William King,Will King,1297,,21.37,ASSUMED decimal means mm.ss,1218157839695413
+2026-09-04,Kelly Householder,Kelly Householder,222,Account related call via other system,0:03:42,"From call-log screenshots supplied by Tim Ramos, Oct 2026",
+2026-09-04,William King,Will King,690,,11.30,ASSUMED decimal means mm.ss,1218180093037422
+2026-09-08,Alicia Battiata,Alicia Battiata,2160,,36:00,ASSUMED mm:ss,1218338988099366
+2026-09-08,Chyna Elias,Chyna Elias,784,,13min 4sec,Explicit units,1218453479467287
+2026-09-08,David Ostendorf,David Ostendorf,1800,,30 minutes,Explicit units,1218294560772970
+2026-09-08,Jonathan Miles,Jonathan Miles,1800,,30,ASSUMED minutes,1218331449954274
+2026-09-08,Kelly Householder,Kelly Householder,2894,Account related call via other system,0:48:14,"From call-log screenshots supplied by Tim Ramos, Oct 2026",
+2026-09-08,Mark Hayes,Mark Hayes,645,,10:45,ASSUMED mm:ss,1218287744127357
+2026-09-08,Scott Jennings,Scott Jennings,2212,,36:52,ASSUMED mm:ss,1218331302226131
+2026-09-08,Teresa Gregorio,Teresa Gregorio,1434,,23.9 minutes,Explicit units,1218292874893239
+2026-09-09,Alicia Battiata,Alicia Battiata,1404,,23:24,ASSUMED mm:ss,1218342097206537
+2026-09-09,Brittany Hohensee,Brittany Hohensee,2225,,37:05,ASSUMED mm:ss,1218340677364980
+2026-09-09,Brittany Hohensee,Brittany Hohensee,982,,16:22,ASSUMED mm:ss,1218340676652516
+2026-09-09,David Ostendorf,David Ostendorf,3600,,1 hour,Explicit units,1218322910682936
+2026-09-09,Kelly Householder,Kelly Householder,2174,Account related call via other system,0:36:14,"From call-log screenshots supplied by Tim Ramos, Oct 2026",
+2026-09-09,Madison McCaskey,Madison McCaskey,6060,,1:41:00,Explicit h:mm:ss,1218336283120455
+2026-09-09,Mark Hayes,Mark Hayes,2174,,36:14,ASSUMED mm:ss,1218339966939348
+2026-09-09,Pedro Jimenez Medina,Pedro Jimenez Medina,4260,,1 hour and 11 minutes,Explicit units,1218339695654480
+2026-09-09,Staci Maples (MAPLES01),Staci Maples,4260,,1hr11min,"Explicit units; corrected Dec 3 2026 by Tim Ramos (was 660, read as 11 min; 1hr11min is 1 hr 11 min)",1218375958166641
+2026-09-10,Brittany Hohensee,Brittany Hohensee,956,,15: 56,ASSUMED mm:ss,1218377638504551
+2026-09-10,Holly Fatla,Holly Koehn,1620,,27 min,Explicit units,1218373451907179
+2026-09-10,Hunter Leake,Hunter Leake,2709,,45:09,ASSUMED mm:ss,1218379976206021
+2026-09-10,Madison McCaskey,Madison McCaskey,4680,,1:53:00 (35 minutes was in 8x8),Stated in note,1218379165271222
+2026-09-11,Chyna Elias,Chyna Elias,1155,,19min 15sec,Explicit units,1218453856044789
+2026-09-11,Jenny Kimerling,Jenny Kimerling,1500,,25 minutes,Explicit units,1218583716545497
+2026-09-11,Kelly Householder,Kelly Householder,274,Account related call via other system,0:04:34,"From call-log screenshots supplied by Tim Ramos, Oct 2026",
+2026-09-11,Lorenz Marsh,Lorenz Marsh,4380,,1hr 13mn,Explicit units,1218477888984090
+2026-09-11,Mark Hayes,Mark Hayes,2232,,37:12,ASSUMED mm:ss,1218400180836002
+2026-09-11,William King,Will King,1002,,16.42,ASSUMED decimal means mm.ss,1218411681735008
+2026-09-11,William King,Will King,1113,,18.33,ASSUMED decimal means mm.ss,1218395409671251
+2026-09-14,Brittany Hohensee,Brittany Hohensee,1869,,31m 9s,Explicit units,1218488092329028
+2026-09-14,Brittany Hohensee,Brittany Hohensee,1053,,17m 33s,Explicit units,1218491942392968
+2026-09-14,Glenys Rodriguez,Glenys Rodriguez Gomez,,,Gnarly By Nature Tree Service,UNPARSEABLE,1218475374727881
+2026-09-14,Glenys Rodriguez,Glenys Rodriguez Gomez,2340,,39,ASSUMED minutes,1218475048100050
+2026-09-14,Jonathan Miles,Jonathan Miles,780,,13,ASSUMED minutes,1218484381189512
+2026-09-14,Kelly Householder,Kelly Householder,4800,Account related call via other system,1:20:00,"From call-log screenshots supplied by Tim Ramos, Oct 2026",
+2026-09-14,Madison McCaskey,Madison McCaskey,1902,,01:00:01.000 (28:19 was on 8x8),Stated in note,1218522181755483
+2026-09-14,Mark Hayes,Mark Hayes,1819,,30:19,ASSUMED mm:ss,1218488041779227
+2026-09-14,Teresa Gregorio,Teresa Gregorio,1352,,22.32,ASSUMED decimal means mm.ss,1218567186345293
+2026-09-14,Teresa Gregorio,Teresa Gregorio,1191,,19m 51s,Explicit units,1218432963056590
+2026-09-15,Chyna Elias,Chyna Elias,4182,,1hr 9min 42sec,Explicit units,1218512596673428
+2026-09-15,David Ostendorf,David Ostendorf,3000,,50 minutes,Explicit units,1218522180251977
+2026-09-15,Hunter Leake,Hunter Leake,1941,,32:21,ASSUMED mm:ss,1218516698724008
+2026-09-15,Jonathan Miles,Jonathan Miles,600,,10,ASSUMED minutes,1218538828999905
+2026-09-15,Kelly Householder,Kelly Householder,853,Account related call via other system,0:14:13,"From call-log screenshots supplied by Tim Ramos, Oct 2026",
+2026-09-15,Madison McCaskey,Madison McCaskey,743,,00:31:35.000 (19:12 on 8x8 12:23 to be added,Stated in note,1218522208597385
+2026-09-15,Mark Hayes,Mark Hayes,2210,,36:50,ASSUMED mm:ss,1218523338069714
+2026-09-15,William King,Will King,2521,,42.01,ASSUMED decimal means mm.ss,1218524333653945
+2026-09-16,Brittany Hohensee,Brittany Hohensee,9060,,2h   31m,Explicit units,1218834661424787
+2026-09-16,Chyna Elias,Chyna Elias,1961,,32min 41sec,Explicit units,1218587173248227
+2026-09-16,Jason Hockett,Jason Hockett,4105,,1:08:25,Explicit h:mm:ss,1218561473107958
+2026-09-16,Jenny Kimerling,Jenny Kimerling,660,,11 minutes,Explicit units,1218583716116056
+2026-09-16,Jenny Kimerling,Jenny Kimerling,1500,,25 Minutes,Explicit units,1218582960293637
+2026-09-16,Kelly Householder,Kelly Householder,2058,Account related call via other system,0:34:18,"From call-log screenshots supplied by Tim Ramos, Oct 2026",
+2026-09-16,Mariel Rosa Hernandez,Mariel Rosa Hernandez,1350,,22:30,ASSUMED mm:ss,1218582728664373
+2026-09-16,Summer Rima,Summer Rima,6480,,1 hour and 48 minutes,Explicit units,1218564270345049
+2026-09-17,Brittany Hohensee,Brittany Hohensee,3501,,58m 21s,Explicit units,1218608105807651
+2026-09-17,Jenny Kimerling,Jenny Kimerling,1440,,24 minutes,Explicit units,1218623212856984
+2026-09-17,Katherine Sanchez Perez,Katherine A. Sanchez Perez,2757,,45 min 57 seg,Explicit units,1218763137124185
+2026-09-17,Staci Maples (MAPLES01),Staci Maples,1560,,26 minutes,Explicit units,1218594110474184
+2026-09-18,Jonathan Miles,Jonathan Miles,3780,,63,ASSUMED minutes,1218643349914759
+2026-09-18,Ladonna Williams,La'Donna Williams,2820,,47 min,Explicit units,1218751082419676
+2026-09-18,Mark Hayes,Mark Hayes,1033,,17:13,ASSUMED mm:ss,1218708505530983
+2026-09-18,William King,Will King,1951,,32.31,ASSUMED decimal means mm.ss,1218645050762949
+2026-09-18,William King,Will King,2050,,34.1,ASSUMED decimal means mm.ss,1218644182704487
+2026-09-21,Haley Mitchell,Haley Mitchell,634,,10:34,ASSUMED mm:ss,1218777736379275
+2026-09-21,Jonathan Miles,Jonathan Miles,780,,13,ASSUMED minutes,1218724776537192
+2026-09-21,Katherine Sanchez Perez,Katherine A. Sanchez Perez,1822,,30 min 22 seg,Explicit units,1218763168142908
+2026-09-21,Kelly Householder,Kelly Householder,5495,Account related call via other system,1:31:35,"From call-log screenshots supplied by Tim Ramos, Oct 2026",
+2026-09-22,Hunter Leake,Hunter Leake,2651,,44:11,ASSUMED mm:ss,1218755164565386
+2026-09-22,Katherine Sanchez Perez,Katherine A. Sanchez Perez,2081,,34 min 41 seg,Explicit units,1218763086112072
+2026-09-22,Kelly Householder,Kelly Householder,8465,Account related call via other system,2:21:05,"From call-log screenshots supplied by Tim Ramos, Oct 2026",
+2026-09-22,Madison McCaskey,Madison McCaskey,3720,,1:02:00,Explicit h:mm:ss,1218782897749974
+2026-09-23,Chyna Elias,Chyna Elias,903,,15min 3sec,Explicit units,1218839799118066
+2026-09-23,Holly Fatla,Holly Koehn,3840,,1hr 4m,Explicit units,1218804877189549
+2026-09-23,Jonathan Miles,Jonathan Miles,540,,9,ASSUMED minutes,1218791637534216
+2026-09-23,Staci Maples (MAPLES01),Staci Maples,600,,10 Minutes,Explicit units,1218864092145374
+2026-09-24,Brittany Hohensee,Brittany Hohensee,1440,,24m,ASSUMED minutes from note,1218845942040615
+2026-09-24,Chyna Elias,Chyna Elias,609,,10min 9sec,Explicit units,1218839819472064
+2026-09-24,Chyna Elias,Chyna Elias,3720,,1hr 2min,Explicit units,1218839957881602
+2026-09-24,Jaclyn Allen,Jaclyn Allen,1290,,21.3,ASSUMED decimal means mm.ss,1218861598756975
+2026-09-24,Jaclyn Allen,Jaclyn Allen,896,,14.56,ASSUMED decimal means mm.ss,1218846969180229
+2026-09-24,Staci Maples (MAPLES01),Staci Maples,15596,,4 Hrs 19 Min 56 seconds,Explicit units,1218881313548603
+2026-09-24,Staci Maples (MAPLES01),Staci Maples,1260,,21 minutes,Explicit units,1218864029232696
+2026-09-24,Taylor Sloan,Taylor Sloan,1126,,18:46,ASSUMED mm:ss,1218829398682390
+2026-09-25,Brittany Hohensee,Brittany Hohensee,4860,,1h 21m,Explicit units,1218883408135970
+2026-09-25,Brittany Hohensee,Brittany Hohensee,2340,,39 minutes,Explicit units,1218883212217606
+2026-09-25,Chyna Elias,Chyna Elias,2400,,40mins,Explicit units,1218952085315686
+2026-09-25,Holly Fatla,Holly Koehn,1491,,24m 51s,Explicit units,1218878578600595
+2026-09-25,Jason Hockett,Jason Hockett,1967,,32:47,ASSUMED mm:ss,1218882120431599
+2026-09-25,Kelly Householder,Kelly Householder,1055,Account related call via other system,0:17:35,"From call-log screenshots supplied by Tim Ramos, Oct 2026",
+2026-09-25,Mark Hayes,Mark Hayes,1904,,31:44,ASSUMED mm:ss,1218869312139530
+2026-09-28,Jonathan Miles,Jonathan Miles,1200,,20,ASSUMED minutes,1218963344951834
+2026-09-28,Taylor Sloan,Taylor Sloan,829,,13:49,ASSUMED mm:ss,1218945549136810
+2026-09-29,Katherine Sanchez Perez,Katherine A. Sanchez Perez,5578,,1 hour 32 mint 58 sec,Explicit units,1219042828531407
+2026-09-29,Katherine Sanchez Perez,Katherine A. Sanchez Perez,5578,,1:32:58,Explicit h:mm:ss,1218990831535062
+2026-09-29,Kelly Householder,Kelly Householder,3193,Account related call via other system,0:53:13,"From call-log screenshots supplied by Tim Ramos, Oct 2026",
+2026-09-29,Nicole Ozoria Minaya,Nicole Ozoria Minaya,2040,,34 Minutes,Explicit units,1219001175303764
+2026-09-30,Chyna Elias,Chyna Elias,2563,Account related call via other system,42min 43sec,Explicit units,1219172243662222
+2026-09-30,Katherine Sanchez Perez,Katherine A. Sanchez Perez,246,,4 Min 6 seg,Explicit units,1219043219616253
+2026-09-30,Katherine Sanchez Perez,Katherine A. Sanchez Perez,279,,4 mnt 39 sec,Explicit units,1219043424301578
+2026-09-30,Kelly Householder,Kelly Householder,866,Account related call via other system,0:14:26,"From call-log screenshots supplied by Tim Ramos, Oct 2026",
+2026-09-30,Pedro Jimenez Medina,Pedro Jimenez Medina,3600,,1 hour,Explicit units,1219072476340066
+2026-10-01,Brittany Hohensee,Brittany Hohensee,4380,,1h 13m,Explicit units,1219083306334243
+2026-10-01,Chyna Elias,Chyna Elias,2681,Account related call via other system,44min 41sec,Explicit units,1219172799245977
+2026-10-01,Chyna Elias,Chyna Elias,797,Account related call via other system,13min 17sec,Explicit units,1219172246262205
+2026-10-01,Chyna Elias,Chyna Elias,4380,Account related call via other system,1hr 13min,Explicit units,1219172290779793
+2026-10-01,Donny Dishmey Febles,Donny Dishmey Febles,2637,,43:57,ASSUMED mm:ss,1219074565254344
+2026-10-01,Haley Mitchell,Haley Mitchell,1559,Account related call via other system,25:59,ASSUMED mm:ss,1219099454018528
+2026-10-01,Jasmine McLain,Jasmine McLain,240,,4 min - disconnected with client and it disconnected 8x8 discussion continue with BA,Explicit units,1219084007487422
+2026-10-01,Keila Moreno Mercado,Keila Moreno,3480,,58 minutes,Explicit units,1219068964343747
+2026-10-01,Lisbeth Cruz Marte,Lisbeth Cruz Marte,3479,Account related call via other system,57m 59s,Explicit units,1219086794375277
+2026-10-01,Tina Stone,Tina Stone,258,Account related call via other system,4m 18s,Explicit units,1219121947993929
+2026-10-01,Tina Stone,Tina Stone,2896,8x8 Issue,48m 16s,Explicit units,1219122103874664
+2026-10-02,Erika Hubbard,Erika Hubbard,780,Account related call via other system,13,ASSUMED minutes,1219120044550985
+2026-10-02,Jasmine McLain,Jasmine McLain,401,Account related call via other system,6m 41s,Explicit units,1219109803985705
+2026-10-02,Katherine Sanchez Perez,Katherine A. Sanchez Perez,345,Account related call via other system,5 min 45 sec,Explicit units,1219116969894597
+2026-10-02,Katherine Sanchez Perez,Katherine A. Sanchez Perez,2883,Account related call via other system,48 Min 3 sec,Explicit units,1219112655916001
+2026-10-02,Mark Hayes,Mark Hayes,2399,Account related call via other system,39:59,ASSUMED mm:ss,1219106293927385
+2026-10-02,Staci Maples (MAPLES01),Staci Maples,495,Account related call via other system,8 min 15s,Explicit units,1219171002934710
+2026-10-05,Holly Fatla,Holly Koehn,621,Account related call via other system,10m 21s,Explicit units,1219364160352368
+2026-10-05,Jason Hockett,Jason Hockett,4199,Account related call via other system,1:09:59,Explicit h:mm:ss,1219189846490991
+2026-10-05,Ruchi Sharma,Ruchi Sharma,900,8x8 Issue,15 mins,Explicit units,1219147054344752
+2026-10-05,Staci Maples (MAPLES01),Staci Maples,837,Account related call via other system,13 minutes 57 sec,Explicit units,1219171300066151
+2026-10-05,Summer Rima,Summer Rima,1560,Account related call via other system,26,ASSUMED minutes,1219433091384402
+2026-10-05,Summer Rima,Summer Rima,1560,Account related call via other system,26,ASSUMED minutes,1219191100725929
+2026-10-05,William King,Will King,622,Account related call via other system,10:22,ASSUMED mm:ss,1219173794443776
+2026-10-06,Donny Dishmey Febles,Donny Dishmey Febles,2637,Account related call via other system,43:57,ASSUMED mm:ss,1219264147374056
+2026-10-06,Donny Dishmey Febles,Donny Dishmey Febles,689,Account related call via other system,11:29,ASSUMED mm:ss,1219264146899570
+2026-10-06,Keila Moreno Mercado,Keila Moreno,2340,Account related call via other system,39 minutes,Explicit units,1219257677754338
+2026-10-06,Keila Moreno Mercado,Keila Moreno,3600,Account related call via other system,1 Hour,Explicit units,1219215820009191
+2026-10-06,Lisbeth Cruz Marte,Lisbeth Cruz Marte,2826,8x8 Issue,47 6s,"47 min 06 sec, confirmed by Tim Ramos Nov 2026",1219265306415098
+2026-10-06,Yenifer Medina Perez,Yenifer Medina,700,Account related call via other system,11 minutes 40 secs,Explicit units,1219238821049877
+2026-10-06,Yenifer Medina Perez,Yenifer Medina,420,Account related call via other system,7 min,Explicit units,1219233622827155
+2026-10-07,Madison McCaskey,Madison McCaskey,1860,8x8 Issue,31 min,Explicit units,1219282304723255
+2026-10-07,Mark Hayes,Mark Hayes,1928,Account related call via other system,32:08,ASSUMED mm:ss,1219267743222979
+2026-10-07,Staci Maples (MAPLES01),Staci Maples,5971,8x8 Issue,1hr 39min 31sec,Explicit units,1219328829964360
+2026-10-08,Madison McCaskey,Madison McCaskey,2503,Account related call via other system,41:43,ASSUMED mm:ss,1219340684953587
+2026-10-08,Mark Hayes,Mark Hayes,1027,Account related call via other system,17:07,ASSUMED mm:ss,1219337427277683
+2026-10-08,Staci Maples (MAPLES01),Staci Maples,2254,Account related call via other system,37min 34sec,Explicit units,1219341258286408
+2026-10-08,Summer Rima,Summer Rima,2220,Account related call via other system,37,ASSUMED minutes,1219417051348245
+2026-10-08,Yenifer Medina Perez,Yenifer Medina,960,Account related call via other system,16 min,Explicit units,1219341934552540
+2026-10-09,Holly Fatla,Holly Koehn,3276,Account related call via other system,54m 36s,Explicit units,1219363975636152
+2026-10-09,Ladonna Williams,La'Donna Williams,2160,Account related call via other system,36,ASSUMED minutes,1219370459409094
+2026-10-09,Lorenz Marsh,Lorenz Marsh,2520,8x8 Issue,42 minutes,Explicit units,1219363720479973
+2026-10-12,Haley Mitchell,Haley Mitchell,299,Account related call via other system,4:59,ASSUMED mm:ss,1220134428761887
+2026-10-12,Mark Hayes,Mark Hayes,1171,Account related call via other system,19:31,ASSUMED mm:ss,1219423576469463
+2026-10-12,Staci Maples (MAPLES01),Staci Maples,738,Account related call via other system,12 minutes 18 seconds,Explicit units,1219440529468401
+2026-10-12,Summer Rima,Summer Rima,1980,Account related call via other system,33,ASSUMED minutes,1219438646382108
+2026-10-12,Teresa Gregorio,Teresa Gregorio,544,Account related call via other system,9m 4s,Explicit units,1219386518843753
+2026-10-12,Teresa Gregorio,Teresa Gregorio,1558,Account related call via other system,25m 58s,Explicit units,1219386655309343
+2026-10-13,Donny Dishmey Febles,Donny Dishmey Febles,3277,Account related call via other system,54:37,ASSUMED mm:ss,1219509602101839
+2026-10-13,Ruchi Sharma,Ruchi Sharma,1200,8x8 Issue,20 Mins,Explicit units,1219444548140157
+2026-10-13,Ruchi Sharma,Ruchi Sharma,1320,8x8 Issue,22Min,Explicit units,1219446272688752
+2026-10-13,Teresa Gregorio,Teresa Gregorio,759,Account related call via other system,12m 39s,Explicit units,1219445979022542
+2026-10-13,Yenifer Medina Perez,Yenifer Medina,1380,Account related call via other system,23 minutes,Explicit units,1219469658173770
+2026-10-14,Holly Fatla,Holly Koehn,188,Account related call via other system,3m 8s,Explicit units,1219522064806969
+2026-10-14,Holly Fatla,Holly Koehn,1762,Account related call via other system,29m 22s,Explicit units,1219521999869437
+2026-10-14,Hunter Leake,Hunter Leake,5580,Account related call via other system,1:33,"1 hr 33 min, confirmed by Tim Ramos Nov 2026",1219516878567199
+2026-10-14,Jasmine McLain,Jasmine McLain,3486,Account related call via other system,58m 6s,Explicit units,1219522466803643
+2026-10-14,Jason Hockett,Jason Hockett,1114,Account related call via other system,18:34,ASSUMED mm:ss,1219500242768652
+2026-10-14,Staci Maples (MAPLES01),Staci Maples,477,Account related call via other system,7 minutes 57 seconds,Explicit units,1219500723079855
+2026-10-14,Teresa Gregorio,Teresa Gregorio,556,Account related call via other system,9m 16s,Explicit units,1219480242955647
+2026-10-14,William King,Will King,2397,Account related call via other system,39.57,ASSUMED decimal means mm.ss,1219520861899977
+2026-10-15,Brittany Hohensee,Brittany Hohensee,2640,Account related call via other system,44m,ASSUMED minutes from note,1219593757585874
+2026-10-15,Chyna Elias,Chyna Elias,1474,Account related call via other system,24min 34sec,Explicit units,1219707723284167
+2026-10-15,Chyna Elias,Chyna Elias,2636,Account related call via other system,43min 56sec,Explicit units,1219707628638240
+2026-10-16,Alicia Battiata,Alicia Battiata,1507,8x8 Issue,25:07,ASSUMED mm:ss,1219583820388229
+2026-10-16,Alicia Battiata,Alicia Battiata,2967,8x8 Issue,00:49:27,Explicit h:mm:ss,1219718943675753
+2026-10-16,Brittany Hohensee,Brittany Hohensee,4980,Account related call via other system,1hr 23m,Explicit units,1219593714062024
+2026-10-16,Yenifer Medina Perez,Yenifer Medina,3960,Account related call via other system,1 hour 6 min,Explicit units,1219594870348691
+2026-10-19,Katherine Sanchez Perez,Katherine A. Sanchez Perez,929,Account related call via other system,15 min 29 sec,Explicit units,1219788282365822
+2026-10-19,Madison McCaskey,Madison McCaskey,1739,Account related call via other system,28:59,ASSUMED mm:ss,1219661026827065
+2026-10-19,Madison McCaskey,Madison McCaskey,6120,Account related call via other system,1:42:00,Explicit h:mm:ss,1219660972112323
+2026-10-19,Yenifer Medina Perez,Yenifer Medina,2445,Account related call via other system,40 min 45 secs,Explicit units,1219663450772022
+2026-10-19,Yenifer Medina Perez,Yenifer Medina,900,Account related call via other system,15 min,Explicit units,1219657823139847
+2026-10-20,Alicia Battiata,Alicia Battiata,1938,Account related call via other system,32:18,ASSUMED mm:ss,1219762463217981
+2026-10-20,Chyna Elias,Chyna Elias,2073,Account related call via other system,34min 33sec,Explicit units,1219707575133760
+2026-10-20,Chyna Elias,Chyna Elias,1611,Account related call via other system,26min 51sec,Explicit units,1219707372923811
+2026-10-20,Holly Fatla,Holly Koehn,794,Account related call via other system,13m 14s,Explicit units,1219714355868933
+2026-10-20,Holly Fatla,Holly Koehn,2390,Account related call via other system,39m 50s,Explicit units,1219714101027878
+2026-10-20,Jenny Kimerling,Jenny Kimerling,3000,Account related call via other system,50 minutes Call ran to 4:50,Explicit units,1219715921613833
+2026-10-20,Madison McCaskey,Madison McCaskey,8880,Account related call via other system,2:28:00,Explicit h:mm:ss,1219718448631142
+2026-10-21,Chyna Elias,Chyna Elias,2361,Account related call via other system,39min 21sec,Explicit units,1219792407118845
+2026-10-21,Haley Mitchell,Haley Mitchell,1166,Account related call via other system,19:26,ASSUMED mm:ss,1219774518129897
+2026-10-21,Hunter Leake,Hunter Leake,2018,Account related call via other system,33:38,ASSUMED mm:ss,1219747940788251
+2026-10-21,Ruchi Sharma,Ruchi Sharma,1200,8x8 Issue,20 Mins,Explicit units,1219721004086119
+2026-10-21,Ruchi Sharma,Ruchi Sharma,2700,8x8 Issue,45 mins,Explicit units,1219720998585439
+2026-10-22,Alicia Battiata,Alicia Battiata,1509,Account related call via other system,25:09,ASSUMED mm:ss,1219800696231402
+2026-10-22,Erika Hubbard,Erika Hubbard,1241,Account related call via other system,20:41,ASSUMED mm:ss,1219795399436360
+2026-10-22,Haley Mitchell,Haley Mitchell,4140,Account related call via other system,1 hour 9 minutes,Explicit units,1219796598745939
+2026-10-22,Haley Mitchell,Haley Mitchell,1195,Account related call via other system,19:55,ASSUMED mm:ss,1219796356576342
+2026-10-22,Katherine Sanchez Perez,Katherine A. Sanchez Perez,5390,Account related call via other system,1 hour 29 Min 50 sec,Explicit units,1219788224881938
+2026-10-22,Keila Moreno Mercado,Keila Moreno,4500,Account related call via other system,1 hour 15 minutes,Explicit units,1219784977458136
+2026-10-22,Yenifer Medina Perez,Yenifer Medina,1500,Account related call via other system,25 min,Explicit units,1219799962792941
+2026-10-22,Yenifer Medina Perez,Yenifer Medina,4500,Account related call via other system,1 hour 15 mins,Explicit units,1219799476376510
+2026-10-23,Mark Hayes,Mark Hayes,2223,Account related call via other system,37:03,ASSUMED mm:ss,1219820679375364
+2026-10-23,Teresa Gregorio,Teresa Gregorio,5700,Account related call via other system,1h 35m,Explicit units,1219803972086734
+2026-10-26,Haley Mitchell,Haley Mitchell,951,Account related call via other system,15:51,ASSUMED mm:ss,1220134416464982
+2026-10-26,Hunter Leake,Hunter Leake,4620,Account related call via other system,1 hr 17 min,Explicit units,1219908981940518
+2026-10-26,Jenny Kimerling,Jenny Kimerling,1440,Account related call via other system,24 minutes,Explicit units,1219913128308736
+2026-10-26,Katherine Sanchez Perez,Katherine A. Sanchez Perez,8501,Client Called Directly,2 h 21 m 41 s,Explicit units,1219913889795811
+2026-10-26,Taylor Sloan,Taylor Sloan,1506,Account related call via other system,25:6,FLAG single-digit seconds,1219904458139257
+2026-10-27,Alicia Battiata,Alicia Battiata,4296,Account related call via other system,1:11:36,Explicit h:mm:ss,1219957745978774
+2026-10-27,Chyna Elias,Chyna Elias,960,Account related call via other system,16min,Explicit units,1219994282890847
+2026-10-27,Chyna Elias,Chyna Elias,1980,Account related call via other system,33min,Explicit units,1219994207190390
+2026-10-27,Glenys Rodriguez,Glenys Rodriguez Gomez,71,Account related call via other system,1:11,"1 min 11 sec, confirmed by Tim Ramos Nov 2026",1219957565862925
+2026-10-27,Holly Fatla,Holly Koehn,2629,Account related call via other system,43m 49s,Explicit units,1219956350507576
+2026-10-27,Jasmine McLain,Jasmine McLain,316,Account related call via other system,5m 16s,Explicit units,1219957565139237
+2026-10-27,Taylor Sloan,Taylor Sloan,3120,8x8 Issue,52 minutes,Explicit units,1219947160456038
+2026-10-27,Taylor Sloan,Taylor Sloan,600,8x8 Issue,10 minutes,Explicit units,1219946878196001
+2026-10-27,Tina Stone,Tina Stone,960,Account related call via other system,16 mins,Explicit units,1219935354614732
+2026-10-28,Chyna Elias,Chyna Elias,2640,Account related call via other system,44min,Explicit units,1219994281970893
+2026-10-28,Glenys Rodriguez,Glenys Rodriguez Gomez,1579,Account related call via other system,26:19,ASSUMED mm:ss,1219997711922646
+2026-10-28,Jasmine McLain,Jasmine McLain,1663,Account related call via other system,27m 43s,Explicit units,1219998151818088
+2026-10-28,Jenny Kimerling,Jenny Kimerling,2940,Account related call via other system,49 minutes,Explicit units,1219978482224371
+2026-10-28,Jonathan Miles,Jonathan Miles,1500,Account related call via other system,25,ASSUMED minutes,1219990545991129
+2026-10-28,Jonathan Miles,Jonathan Miles,840,Account related call via other system,14,ASSUMED minutes,1219985417172902
+2026-10-28,Madison McCaskey,Madison McCaskey,2640,Account related call via other system,44:00,ASSUMED mm:ss,1219999017578732
+2026-10-28,Madison McCaskey,Madison McCaskey,1911,Account related call via other system,31:51,ASSUMED mm:ss,1219999191300554
+2026-10-28,Scott Jennings,Scott Jennings,3470,Account related call via other system,57:50,ASSUMED mm:ss,1219997926400447
+2026-10-28,Taylor Sloan,Taylor Sloan,1440,8x8 Issue,24:00,ASSUMED mm:ss,1220007152882537
+2026-10-29,Erika Hubbard,Erika Hubbard,1860,8x8 Issue,31 mins,Explicit units,1220034449479933
+2026-10-29,Holly Fatla,Holly Koehn,793,Account related call via other system,13m 13s,Explicit units,1220029946625134
+2026-10-29,Jasmine McLain,Jasmine McLain,566,Account related call via other system,9a 26s,"9 min 26 sec, confirmed by Tim Ramos Nov 2026",1220020690010525
+2026-10-29,Jason Hockett,Jason Hockett,3458,Account related call via other system,57:38,ASSUMED mm:ss,1220032792092967
+2026-10-29,Scott Jennings,Scott Jennings,6359,Account related call via other system,01:45:59,Explicit h:mm:ss,1220029205990509
+2026-10-29,Stephanie Stalone (STALOS01),Stephanie Noffsinger,3313,Account related call via other system,55.13,ASSUMED decimal means mm.ss,1220057747687899
+2026-10-30,Brittany Hohensee,Brittany Hohensee,1320,Account related call via other system,22m,ASSUMED minutes from note,1220089026065319
+2026-10-30,Jason Hockett,Jason Hockett,3885,Account related call via other system,1:04:45,Explicit h:mm:ss,1220082819278186
+2026-10-30,Mark Hayes,Mark Hayes,1850,Account related call via other system,30:50,ASSUMED mm:ss,1220058728128228
+2026-11-02,Brittany Hohensee,Brittany Hohensee,2536,Account related call via other system,00:42:16,Explicit h:mm:ss,1220183929474177
+2026-11-02,Casey Nugent,Casey Nugent,2160,Account related call via other system,36 minutes,Explicit units,1220151914564214
+2026-11-02,Keila Moreno Mercado,Keila Moreno,1800,8x8 Issue,30 minutes,Explicit units,1220174346176141
+2026-11-03,Brittany Hohensee,Brittany Hohensee,1291,Account related call via other system,00:21:31,Explicit h:mm:ss,1220183928606924
+2026-11-03,Casey Nugent,Casey Nugent,2100,Account related call via other system,00:35:00,Explicit h:mm:ss,1220271236781746
+2026-11-03,Lauren Crutchfield,Lauren Crutchfield,1141,Account related call via other system,19 minutes and 1 second,Explicit units,1220187093843833
+2026-11-03,William King,Will King,1252,Account related call via other system,00:20:52,Explicit h:mm:ss,1220172142763804
+2026-11-04,Alicia Battiata,Alicia Battiata,2002,8x8 Issue,00:33:22,Explicit h:mm:ss,1220229215342068
+2026-11-04,Brittany Hohensee,Brittany Hohensee,972,Account related call via other system,00:16:12,Explicit h:mm:ss,1220230890780392
+2026-11-04,Jenny Kimerling,Jenny Kimerling,1200,Client Called Directly,00:20:00,Explicit h:mm:ss,1220231432253862
+2026-11-04,Sydney Pacheco,Sydney Pacheco,2226,Account related call via other system,00:37:06,Explicit h:mm:ss,1220231305210890
+2026-11-04,William King,Will King,1384,Account related call via other system,00:23:04,Explicit h:mm:ss,1220225417224246
+2026-11-04,Chyna Elias,Chyna Elias,606,Account related call via other system,00:10:06,Explicit h:mm:ss; submitted Nov 16,1220588157824151
+2026-11-05,Lisbeth Cruz Marte,Lisbeth Cruz Marte,3899,Account related call via other system,01:04:59,Explicit h:mm:ss,1220295126061579
+2026-11-05,Summer Rima,Summer Rima,3780,8x8 Issue,01:03:00,"Explicit h:mm:ss; corrected in Asana Nov 13 (was 103, read as 103 min)",1220272135458228
+2026-11-05,Teresa Gregorio,Teresa Gregorio,729,Account related call via other system,00:12:09,Explicit h:mm:ss; corrected in Asana Nov 30 (was 12m 29s),1220371182191735
+2026-11-05,Teresa Gregorio,Teresa Gregorio,2700,8x8 Issue,00:45:00,Explicit units; Reliable Surveys,1220503957315048
+2026-11-06,Brittany Hohensee,Brittany Hohensee,6252,8x8 Issue,01:44:12,Explicit h:mm:ss,1220310365560281
+2026-11-06,Holly Fatla,Holly Koehn,960,Account related call via other system,16m,ASSUMED minutes from note,1220314573249719
+2026-11-06,Hunter Leake,Hunter Leake,3309,Account related call via other system,55:09:00,"55 min 09 sec, confirmed by Tim Ramos Nov 2026",1220308649137041
+2026-11-06,Mark Hayes,Mark Hayes,1714,8x8 Issue,28:34,ASSUMED mm:ss,1220313884091306
+2026-11-06,Mark Hayes,Mark Hayes,1744,Account related call via other system,29:04,ASSUMED mm:ss,1220313697907318
+2026-11-06,Mark Hayes,Mark Hayes,1731,8x8 Issue,28:51,ASSUMED mm:ss,1220313925190131
+2026-11-09,Brittany Hohensee,Brittany Hohensee,4466,Account related call via other system,01:14:26,Explicit h:mm:ss,1220361530920222
+2026-11-09,Brittany Hohensee,Brittany Hohensee,972,Account related call via other system,00:16:12,Explicit h:mm:ss,1220361204990745
+2026-11-09,Taylor Sloan,Taylor Sloan,2940,8x8 Issue,00:49:00,Explicit h:mm:ss; confirmed in Asana Nov 16 (was 49),1220355538008863
+2026-11-09,William King,Will King,1536,Account related call via other system,00:25.36,FLAG mixed separators; read as 25m36s,1220364180497283
+2026-11-09,Chyna Elias,Chyna Elias,1860,Account related call via other system,00:31:00,Explicit h:mm:ss; submitted Nov 16,1220588248371891
+2026-11-10,Erika Hubbard,Erika Hubbard,2402,8x8 Issue,00:40:02,Explicit h:mm:ss,1220406908265327
+2026-11-10,Teresa Gregorio,Teresa Gregorio,584,Account related call via other system,9m 44s,Explicit units,1220374632810886
+2026-11-10,Teresa Gregorio,Teresa Gregorio,785,Account related call via other system,13m 5s,Explicit units,1220373906755145
+2026-11-11,Hunter Leake,Hunter Leake,5507,Account related call via other system,01:31:47,Explicit h:mm:ss,1220449667612651
+2026-11-12,Teresa Gregorio,Teresa Gregorio,601,Account related call via other system,10m 1s,Explicit units; possible duplicate of next row (same account),1220469068022373
+2026-11-12,Teresa Gregorio,Teresa Gregorio,509,Account related call via other system,8m 29s,Explicit units,1220477021921731
+2026-11-12,Teresa Gregorio,Teresa Gregorio,601,Account related call via other system,10m 1s,Explicit units; possible duplicate of earlier row (same account),1220469029386932
+2026-11-12,Teresa Gregorio,Teresa Gregorio,745,Account related call via other system,12m 25s,Explicit units,1220477022779504
+2026-11-12,Holly Fatla,Holly Koehn,3192,Account related call via other system,00:53:12,Explicit h:mm:ss,1220502685013125
+2026-11-12,Holly Fatla,Holly Koehn,1961,Account related call via other system,00:32:41,Explicit h:mm:ss,1220515801439366
+2026-11-12,Jasmine McLain,Jasmine McLain,1314,Account related call via other system,00:21:54,Explicit h:mm:ss,1220523891802337
+2026-11-12,Jasmine McLain,Jasmine McLain,332,Account related call via other system,00:05:32,Explicit h:mm:ss,1220523942892442
+2026-11-12,Chyna Elias,Chyna Elias,1108,Account related call via other system,00:18:28,Explicit h:mm:ss; submitted Nov 16,1220587897886261
+2026-11-12,Chyna Elias,Chyna Elias,2681,Account related call via other system,00:44:41,Explicit h:mm:ss; submitted Nov 16,1220587171446933
+2026-11-13,Haley Mitchell,Haley Mitchell,4715,Account related call via other system,01:18:35,Explicit h:mm:ss,1220545572103969
+2026-11-13,Holly Fatla,Holly Koehn,1283,Account related call via other system,00:21:23,Explicit h:mm:ss,1220531738646270
+2026-11-13,Jenny Kimerling,Jenny Kimerling,1620,8x8 Issue,00:27:00,Explicit h:mm:ss,1220527954106463
+2026-11-13,Glenys Rodriguez,Glenys Rodriguez Gomez,2212,Account related call via other system,00:36:52,Explicit h:mm:ss; same account and length as Yenifer Medina (shared call),1220523631561276
+2026-11-13,Yenifer Medina Perez,Yenifer Medina,2212,Account related call via other system,00:36:52,Explicit h:mm:ss; same account and length as Glenys Rodriguez (shared call),1220523297490025
+2026-11-13,Lauren Crutchfield,Lauren Crutchfield,642,Account related call via other system,00:10:42,Explicit h:mm:ss,1220521929932046
+2026-11-13,Lisbeth Cruz Marte,Lisbeth Cruz Marte,900,8x8 Issue,15 mins,Explicit units; submitted Nov 18,1220673207477541
+2026-11-13,Haley Mitchell,Haley Mitchell,1658,8x8 Issue,00:27:38,Explicit h:mm:ss; submitted Nov 17,1220640390599742
+2026-11-16,Sydney Pacheco,Sydney Pacheco,3500,Account related call via other system,00:58:20,Explicit h:mm:ss,1220593245868107
+2026-11-16,Chyna Elias,Chyna Elias,1380,Account related call via other system,00:23:00,Explicit h:mm:ss,1220602175211996
+2026-11-16,Chyna Elias,Chyna Elias,1942,Account related call via other system,00:32:22,Explicit h:mm:ss,1220587193060475
+2026-11-16,Taylor Sloan,Taylor Sloan,1972,Account related call via other system,32:52,ASSUMED mm:ss,1220636969532463
+2026-11-17,Lisbeth Cruz Marte,Lisbeth Cruz Marte,4360,8x8 Issue,01:12:40,Explicit h:mm:ss,1220673826662193
+2026-11-17,Glenys Rodriguez,Glenys Rodriguez Gomez,4980,8x8 Issue,01:23:00,Explicit h:mm:ss; corrected in Asana Nov 20 (was 01:23),1220669008527856
+2026-11-17,Madison McCaskey,Madison McCaskey,3617,Account related call via other system,1:00:17,Explicit h:mm:ss,1220637930255518
+2026-11-17,Holly Fatla,Holly Koehn,1924,8x8 Issue,00:32:04,Explicit h:mm:ss,1220636461497492
+2026-11-17,Holly Fatla,Holly Koehn,1164,Account related call via other system,00:19:24,Explicit h:mm:ss,1220636461222759
+2026-11-17,Holly Fatla,Holly Koehn,3600,Account related call via other system,01:00:00,Explicit h:mm:ss,1220637232937938
+2026-11-17,Brittany Hohensee,Brittany Hohensee,1852,Account related call via other system,00:30:52,Explicit h:mm:ss,1220640392574918
+2026-11-17,Sydney Pacheco,Sydney Pacheco,1901,Account related call via other system,00:31:41,Explicit h:mm:ss,1220636220135558
+2026-11-17,Sydney Pacheco,Sydney Pacheco,1343,Account related call via other system,00:22:23,Explicit h:mm:ss,1220636123537836
+2026-11-18,Madison McCaskey,Madison McCaskey,4206,8x8 Issue,01:10:06,Explicit h:mm:ss,1220691371652920
+2026-11-18,Brittany Hohensee,Brittany Hohensee,1370,Account related call via other system,00:22:50,Explicit h:mm:ss,1220690357295855
+2026-11-18,Brittany Hohensee,Brittany Hohensee,3660,8x8 Issue,01:01:00,Explicit h:mm:ss,1220690392208271
+2026-11-18,Brittany Hohensee,Brittany Hohensee,4500,8x8 Issue,01:15:00,Explicit h:mm:ss,1220690081318372
+2026-11-18,Antonio Perez,Antonio Perez,4664,Account related call via other system,01:17:44,Explicit h:mm:ss,1220689839089665
+2026-11-18,Taylor Sloan,Taylor Sloan,620,Account related call via other system,10:20,ASSUMED mm:ss,1220689088110368
+2026-11-19,William King,Will King,1958,Account related call via other system,00:32:38,Explicit h:mm:ss,1220725082493071
+2026-11-19,Chyna Elias,Chyna Elias,1020,Account related call via other system,00:17:00,Explicit h:mm:ss,1220723199302479
+2026-11-19,Jasmine McLain,Jasmine McLain,715,Account related call via other system,00:11:55,Explicit h:mm:ss,1220715515440051
+2026-11-19,Jasmine McLain,Jasmine McLain,435,Account related call via other system,00:07:15,Explicit h:mm:ss,1220750745632869
+2026-11-20,Holly Fatla,Holly Koehn,1203,Account related call via other system,00:20:03,Explicit h:mm:ss,1220754094571183
+2026-11-20,Holly Fatla,Holly Koehn,1837,Account related call via other system,00:30:37,Explicit h:mm:ss,1220754168756509
+2026-11-20,Jaclyn Allen,Jaclyn Allen,1416,Account related call via other system,00.23.36,FLAG periods as separators; read as 23m36s,1220753553987793
+2026-11-20,Jaclyn Allen,Jaclyn Allen,3153,Account related call via other system,00:52.33,FLAG mixed separators; read as 52m33s,1220746689502555
+2026-11-20,Donny Dishmey Febles,Donny Dishmey Febles,783,Account related call via other system,00:13:03,Explicit h:mm:ss,1220750440757360
+2026-11-23,Brittany Hohensee,Brittany Hohensee,1810,Account related call via other system,00:30:10,Explicit h:mm:ss,1220826999511753
+2026-11-23,Mansi Aggarwal,Mansi Aggarwal,2700,Account related call via other system,45 mins,Explicit units,1220774978409883
+2026-11-24,Pedro Jimenez Medina,Pedro Jimenez Medina,1582,Account related call via other system,00:26:22,Explicit h:mm:ss; corrected in Asana Nov 30 (was 00:25:00),1220885918533053
+2026-11-25,Mansi Aggarwal,Mansi Aggarwal,4500,Account related call via other system,01:15:00,Explicit h:mm:ss,1220887639442919
+2026-11-26,Mansi Aggarwal,Mansi Aggarwal,3600,Account related call via other system,01:00:00,Explicit h:mm:ss,1220935179679260
+2026-11-30,Jasmine McLain,Jasmine McLain,165,Account related call via other system,00:02:45,Explicit h:mm:ss,1221037430293310
+2026-12-01,Lisbeth Cruz Marte,Lisbeth Cruz Marte,718,8x8 Issue,00:11:58,"Explicit h:mm:ss; same account as the 00:10:51 record that day (PRV Tree Service), possible duplicate",1221071234043320
+2026-12-01,Lisbeth Cruz Marte,Lisbeth Cruz Marte,651,8x8 Issue,00:10:51,"Explicit h:mm:ss; same account as the 00:11:58 record that day (PRV Tree Service), possible duplicate",1221101174035129
+2026-12-01,Keila Moreno Mercado,Keila Moreno,2100,8x8 Issue,00:35:00,Explicit h:mm:ss,1221100875562230
+2026-12-02,Mansi Aggarwal,Mansi Aggarwal,2700,8x8 Issue,45 mins,Explicit units,1221082437277794
+2026-12-02,Mansi Aggarwal,Mansi Aggarwal,3120,Account related call via other system,00:52:00,Explicit h:mm:ss,1221081555833583
+2026-12-02,Mansi Aggarwal,Mansi Aggarwal,2100,8x8 Issue,00:35:00,Explicit h:mm:ss,1221081505170919
+2026-12-02,Summer Rima,Summer Rima,1855,Account related call via other system,00:30:55,Explicit h:mm:ss,1221130663916395
+2026-12-02,Kelly Householder,Kelly Householder,2334,Account related call via other system,00:38:54,Explicit h:mm:ss,1221115081835086
+2026-12-02,Holly Fatla,Holly Koehn,2620,Account related call via other system,00:43:40,Explicit h:mm:ss,1221114832289558
+2026-12-02,Jonathan Miles,Jonathan Miles,2340,Account related call via other system,39,ASSUMED minutes,1221114929165890
+2026-12-02,Jonathan Miles,Jonathan Miles,2760,Account related call via other system,46,ASSUMED minutes,1221112102588235
+2026-12-02,Haley Mitchell,Haley Mitchell,3411,Account related call via other system,00:56:51,Explicit h:mm:ss,1221113890502378
+2026-12-02,Lauren Crutchfield,Lauren Crutchfield,625,Account related call via other system,00:10:25,Explicit h:mm:ss,1221107304016769
+2026-12-03,Mansi Aggarwal,Mansi Aggarwal,7500,Account related call via other system,02:05:00,Explicit h:mm:ss,1221118948627138
+2026-12-03,Jonathan Miles,Jonathan Miles,4500,Account related call via other system,01:15:00,Explicit h:mm:ss,1221142248701599
+2026-12-03,Keila Moreno Mercado,Keila Moreno,3384,8x8 Issue,00:56:24,Explicit h:mm:ss,1221144363696729
+2026-12-03,Taylor Sloan,Taylor Sloan,1260,Account related call via other system,00:21:00,Explicit h:mm:ss,1221146798401294
+2026-12-03,Taylor Sloan,Taylor Sloan,1345,Account related call via other system,00:22:25,Explicit h:mm:ss,1221149254359479
+2026-12-03,Alicia Battiata,Alicia Battiata,3889,8x8 Issue,1:04:49,Explicit h:mm:ss,1221149386924356
+2026-12-03,Mark Hayes,Mark Hayes,1203,Account related call via other system,00:20:03,Explicit h:mm:ss,1221151384554197
+2026-12-03,Jasmine McLain,Jasmine McLain,1083,Account related call via other system,00:18:03,Explicit h:mm:ss,1221154071709841
+2026-12-03,Jasmine McLain,Jasmine McLain,1680,Account related call via other system,00:28:00,Explicit h:mm:ss,1221154231085021
+2026-12-03,Jasmine McLain,Jasmine McLain,557,Account related call via other system,00:09:17,Explicit h:mm:ss,1221154126285427
